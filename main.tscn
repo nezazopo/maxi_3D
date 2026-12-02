@@ -2,9 +2,26 @@
 
 [ext_resource type="Script" uid="uid://cqiq86vbtdp71" path="res://Zival.gd" id="1_ig7tw"]
 [ext_resource type="Script" uid="uid://bu2qd4b6irqdx" path="res://button.gd" id="2_0xm2m"]
+[ext_resource type="PackedScene" uid="uid://stobaqe03nn3" path="res://tla.blend" id="2_1bvp3"]
 [ext_resource type="PackedScene" uid="uid://cwt27xkdotk4d" path="res://kuza.blend" id="2_h2yge"]
+[ext_resource type="PackedScene" uid="uid://bs72ogkvdd7d6" path="res://addons/proto_controller/proto_controller.tscn" id="4_1bvp3"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_0xm2m"]
+
+[sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_lquwl"]
+data = PackedVector3Array(-1, 0, 1, 1, 0, -1, 1, 0, 1, -1, 0, 1, -1, 0, -1, 1, 0, -1)
+
+[sub_resource type="PhysicalSkyMaterial" id="PhysicalSkyMaterial_lquwl"]
+
+[sub_resource type="Sky" id="Sky_7mycd"]
+sky_material = SubResource("PhysicalSkyMaterial_lquwl")
+
+[sub_resource type="Environment" id="Environment_lquwl"]
+background_mode = 1
+background_color = Color(0.8293545, 0.9418621, 0.985774, 1)
+sky = SubResource("Sky_7mycd")
+ambient_light_source = 3
+ambient_light_color = Color(1, 1, 1, 1)
 
 [node name="main" type="Node3D" unique_id=1297904297]
 
@@ -17,6 +34,25 @@ script = ExtResource("1_ig7tw")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Kuža/Area3D" unique_id=1957870518]
 shape = SubResource("BoxShape3D_0xm2m")
+
+[node name="tla" parent="Kuža" unique_id=1987328895 instance=ExtResource("2_1bvp3")]
+transform = Transform3D(22.607277, 0, 0, 0, 22.607277, 0, 0, 0, 22.607277, -1.3756104, -2.702118, 5.3466797)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Kuža/tla" unique_id=1382282954]
+transform = Transform3D(4.617232, 0, 0, 0, 4.617232, 0, 0, 0, 4.617232, 0, 0, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Kuža/tla/StaticBody3D" unique_id=1654997075]
+shape = SubResource("ConcavePolygonShape3D_lquwl")
+
+[node name="ProtoController" parent="Kuža" unique_id=2136224032 instance=ExtResource("4_1bvp3")]
+transform = Transform3D(7.1114845, 0, 0, 0, 7.1114845, 0, 0, 0, 7.1114845, 6.17334, 0, -17.649902)
+
+[node name="Mesh" parent="Kuža/ProtoController" index="0"]
+transform = Transform3D(2.3467016, 0, 0, 0, 2.3467016, 0, 0, 0, 2.3467016, 0, 1.9230375, 0)
+
+[node name="Camera3D" parent="Kuža/ProtoController/Head" index="0"]
+transform = Transform3D(0.14061762, 0, 0, 0, 0.14061762, 0, 0, 0, 0.14061762, 0, 1.6, 0)
+near = 0.001
 
 [node name="Button" type="Button" parent="." unique_id=1446809376]
 anchors_preset = 7
@@ -33,22 +69,27 @@ grow_vertical = 0
 text = "Klik!"
 script = ExtResource("2_0xm2m")
 
-[node name="Camera3D" type="Camera3D" parent="." unique_id=179425128]
-transform = Transform3D(0.55739737, 0, 0.83024585, 0, 1, 0, -0.83024585, 0, 0.55739737, 7.455288, -0.10760546, 2.7208853)
-
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=18448952]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.3304367, 22.25993, 0)
-light_energy = 0.73
-light_indirect_energy = 0.82
-light_volumetric_fog_energy = 0.73
-light_specular = 0.0
+light_color = Color(0.9999996, 0.9198528, 0.78240967, 1)
+light_energy = 3.0
+light_indirect_energy = 17.125
+light_volumetric_fog_energy = 0.0
+light_angular_distance = 27.57
+light_specular = 0.042
 shadow_enabled = true
-shadow_bias = 4.223
+shadow_bias = 3.097
 shadow_normal_bias = 0.66
 shadow_opacity = 0.0
 shadow_blur = 10.0
 
 [node name="kuza" parent="." unique_id=362565945 instance=ExtResource("2_h2yge")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.1686993, 3.5683088, -3.170724)
+transform = Transform3D(1.7107408, 0, 0, 0, 1.7107408, 0, 0, 0, 1.7107408, -5.1686993, 7.6763716, 7.03057)
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1773925284]
+environment = SubResource("Environment_lquwl")
 
 [connection signal="pressed" from="Button" to="Button" method="_on_pressed"]
+
+[editable path="Kuža/tla"]
+[editable path="Kuža/ProtoController"]
