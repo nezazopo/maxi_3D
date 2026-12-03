@@ -1,0 +1,10 @@
+extends Panel
+@onready var text_tocke: Label = $TextTocke
+@onready var game_manager: Node = $"../../GameManager"
+
+# Called when the node enters the scene tree for the first time.
+func _ready() -> void:
+	text_tocke.text = "Točke: " + str(game_manager.tocke)
+
+func updateTocke():
+	text_tocke.text = "Točke: " + str(game_manager.tocke)

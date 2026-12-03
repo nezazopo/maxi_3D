@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://d3lki202433np"]
+
+[ext_resource type="Script" uid="uid://lxykhckv4bxw" path="res://scripts/scripts_liki/Lik.gd" id="1_uqrwn"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_jg0ah"]
+
+[node name="Lik" type="Node3D" unique_id=1641441198]
+script = ExtResource("1_uqrwn")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1658064606]
+
+[node name="Area3D" type="Area3D" parent="." unique_id=1534721098]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D" unique_id=1813632624]
+shape = SubResource("BoxShape3D_jg0ah")

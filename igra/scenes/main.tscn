@@ -1,0 +1,1213 @@
+[gd_scene format=3 uid="uid://b55hhny07f05t"]
+
+[ext_resource type="Script" uid="uid://dmnm30uihfj4r" path="res://scripts/game_manager.gd" id="5_tbgi4"]
+[ext_resource type="PackedScene" uid="uid://uvxvo7svjy2o" path="res://assets/modeli/tla.blend" id="6_muem4"]
+[ext_resource type="PackedScene" uid="uid://bs72ogkvdd7d6" path="res://addons/proto_controller/proto_controller.tscn" id="8_85g3d"]
+[ext_resource type="PackedScene" uid="uid://bhdfjfmjqfem4" path="res://assets/modeli/maxi3d/kocka.blend" id="9_j4bwh"]
+[ext_resource type="Shader" uid="uid://cygrwf1o5r8kp" path="res://main.gdshader" id="16_muem4"]
+[ext_resource type="Theme" uid="uid://tfhdn236x6mx" path="res://theme1.tres" id="20_j8jky"]
+[ext_resource type="Texture2D" uid="uid://ct62s3pnqy73u" path="res://assets/ikone/puscice_desno_white.png" id="29_j8jky"]
+[ext_resource type="Theme" uid="uid://bfwlny1oxbfb7" path="res://theme2.tres" id="29_qkpxi"]
+[ext_resource type="Texture2D" uid="uid://mltsmea480lf" path="res://assets/ikone/knjiga.png" id="33_dgi5k"]
+[ext_resource type="Texture2D" uid="uid://bpfuspbc5kd6s" path="res://assets/ikone/backpack_white.png" id="34_j8jky"]
+[ext_resource type="Texture2D" uid="uid://blw2cp3yx8olm" path="res://assets/ikone/pomoc.png" id="36_fuf3a"]
+[ext_resource type="Texture2D" uid="uid://dpffi5gd1fuj7" path="res://assets/ikone/puscice_levo_white.png" id="38_0loja"]
+[ext_resource type="Texture2D" uid="uid://bin600i5hs484" path="res://assets/ikone/tipka.png" id="38_5he1u"]
+[ext_resource type="Texture2D" uid="uid://ciffugmgniicq" path="res://assets/ikone/kriz.png" id="38_ids8r"]
+[ext_resource type="PackedScene" uid="uid://cjbthrjnggv8r" path="res://scenes/rastlina.tscn" id="43_cjqg0"]
+[ext_resource type="AudioStream" uid="uid://53doggbqu46k" path="res://assets/avdio/soundreality-birds-forest-nature-445379.mp3" id="49_j2jfr"]
+[ext_resource type="AudioStream" uid="uid://b2u0bp2jcd3th" path="res://assets/avdio/joentnt-walk-on-grass-3-291986.mp3" id="50_j2jfr"]
+[ext_resource type="Texture2D" uid="uid://ddnhbbyr1r5jm" path="res://assets/ikone/tipkaEnter.svg" id="50_mlv25"]
+[ext_resource type="AudioStream" uid="uid://c1la3nai3u6ne" path="res://assets/avdio/miraclei-sample_error_fail01_kofi_by_miraclei-360129.mp3" id="51_bu4jf"]
+[ext_resource type="AudioStream" uid="uid://cnj41n4hb6eh4" path="res://assets/avdio/freesound_community-rightanswer-95219.mp3" id="52_bu4jf"]
+[ext_resource type="AudioStream" uid="uid://dt85c0qiicram" path="res://assets/avdio/yodguard-item-pickup-3-540193.mp3" id="52_o7ddy"]
+[ext_resource type="AudioStream" uid="uid://dg76gh8yd7u7d" path="res://assets/avdio/bithuh-pop-win-casino-winning-398059.mp3" id="71_gdvew"]
+[ext_resource type="AudioStream" uid="uid://h1evlj75ntap" path="res://assets/avdio/universfield-marimba-game-over-250960.mp3" id="72_kjtvk"]
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_jscy8"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_pm3ni"]
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_jkv2x"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_c571f"]
+radius = 0.5056173
+
+[sub_resource type="GDScript" id="GDScript_ids8r"]
+script/source = "extends \"res://scripts/scripts_stvari/stvar.gd\"
+
+func _ready() -> void:
+	super._ready()
+	
+func vrniSliko():
+	pass
+	#var slika = preload(\"res://assets/rastline/cemaz/cemaz.jpg\")
+	#return slika
+"
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_0loja"]
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_e755i"]
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_vchkt"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_xljpf"]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_7iui7"]
+points = PackedVector3Array(-30, -0.5, -30, -30, 0.5, -30, 29.999996, -0.5, -30, -30, -0.5, 29.999996, -30, 0.5, 29.999996, 29.999996, 0.5, -30, 29.999996, -0.5, 29.999996, 29.999996, 0.5, 29.999996)
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_jkv2x"]
+sky_top_color = Color(0.12675866, 0.49858016, 0.72374344, 1)
+sky_horizon_color = Color(0.4397096, 0.71199214, 0.69824743, 1)
+
+[sub_resource type="Sky" id="Sky_jbj1t"]
+sky_material = SubResource("ProceduralSkyMaterial_jkv2x")
+
+[sub_resource type="Environment" id="Environment_jkv2x"]
+background_mode = 2
+background_energy_multiplier = 1.46
+sky = SubResource("Sky_jbj1t")
+ambient_light_source = 2
+ambient_light_color = Color(0.36810192, 0.36810198, 0.36810192, 1)
+ambient_light_sky_contribution = 0.35
+ambient_light_energy = 2.13
+reflected_light_source = 1
+tonemap_mode = 2
+glow_enabled = true
+
+[sub_resource type="CameraAttributesPractical" id="CameraAttributesPractical_jkv2x"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_dp3eg"]
+shader = ExtResource("16_muem4")
+shader_parameter/radius = 0.5
+shader_parameter/center = Vector2(0.5, 0.5)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_2cjbq"]
+bg_color = Color(0, 0, 0, 0)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+shadow_color = Color(1, 1, 1, 0.41960785)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_chjal"]
+bg_color = Color(0, 0, 0, 0)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+shadow_color = Color(1, 1, 1, 0.08235294)
+shadow_size = 23
+
+[sub_resource type="Theme" id="Theme_0ld40"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_muem4"]
+region_rect = Rect2(-0.27322388, 0.08685303, 740.192, 465.00394)
+
+[sub_resource type="Theme" id="Theme_jkv2x"]
+
+[sub_resource type="GDScript" id="GDScript_ya4ey"]
+script/source = "extends Label
+@onready var game_manager: Node = $\"../../../GameManager\"
+# Called when the node enters the scene tree for the first time.
+func _ready() -> void:
+	pass
+
+
+# Called every frame. 'delta' is the elapsed time since the previous frame.
+func _process(delta: float) -> void:
+	pass
+"
+
+[sub_resource type="GDScript" id="GDScript_muem4"]
+script/source = "extends TextureRect
+
+
+# Called when the node enters the scene tree for the first time.
+func _ready() -> void:
+	pass # Replace with function body.
+
+
+# Called every frame. 'delta' is the elapsed time since the previous frame.
+func _process(delta: float) -> void:
+	pass
+"
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_dp3eg"]
+
+[node name="main" type="Node3D" unique_id=2027404022]
+
+[node name="CrniBezeg" parent="." unique_id=1397879530 instance=ExtResource("43_cjqg0")]
+
+[node name="MeshInstance3D" parent="CrniBezeg" index="0" unique_id=1893549]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -33)
+
+[node name="Area3D" parent="CrniBezeg" index="1" unique_id=150169033]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.43687993, -32)
+
+[node name="kocka" parent="CrniBezeg" unique_id=1597631660 instance=ExtResource("9_j4bwh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, -33)
+
+[node name="Dob" parent="." unique_id=1287512197 instance=ExtResource("43_cjqg0")]
+
+[node name="MeshInstance3D_dob" type="MeshInstance3D" parent="Dob" unique_id=1185020923]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -41.28421, 0, -36)
+mesh = SubResource("ArrayMesh_jscy8")
+skeleton = NodePath("")
+
+[node name="Area3D3" type="Area3D" parent="Dob" unique_id=1839914357]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -39.39221, 0, -37.31682)
+
+[node name="CollisionShape3D_dob" type="CollisionShape3D" parent="Dob/Area3D3" unique_id=920470063]
+transform = Transform3D(11.895375, 0, 0, 0, 11.895375, 0, 0, 0, 11.895375, 0, 0, 0)
+shape = SubResource("SphereShape3D_pm3ni")
+
+[node name="kocka" parent="Dob" unique_id=546548635 instance=ExtResource("9_j4bwh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -39, 1, -37)
+
+[node name="Cemaz" parent="." unique_id=143892718 instance=ExtResource("43_cjqg0")]
+
+[node name="Area3D" parent="Cemaz" index="1" unique_id=150169033]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -17, -0.43687993, -5)
+
+[node name="MeshInstance3D_cemaz" type="MeshInstance3D" parent="Cemaz" unique_id=298896123]
+transform = Transform3D(0.5, 0, 0, 0, 0.5, 0, 0, 0, 0.5, -15.487415, 0.54433095, -7.058029)
+cast_shadow = 0
+gi_mode = 2
+mesh = SubResource("ArrayMesh_jkv2x")
+skeleton = NodePath("")
+
+[node name="Area3D3" type="Area3D" parent="Cemaz" unique_id=769897866]
+transform = Transform3D(0.458182, 0, 0, 0, 0.458182, 0, 0, 0, 0.458182, -14.736067, 0.54433095, -7.431418)
+
+[node name="CollisionShape3D_cemaz" type="CollisionShape3D" parent="Cemaz/Area3D3" unique_id=897611270]
+transform = Transform3D(9.953164, 0, 0, 0, 9.953164, 0, 0, 0, 9.953164, -0.2996292, 1.1245732, 0.06418854)
+shape = SubResource("SphereShape3D_c571f")
+
+[node name="kocka" parent="Cemaz" unique_id=1170011539 instance=ExtResource("9_j4bwh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15, 2, -7)
+
+[node name="SmrdljiviBezeg" parent="." unique_id=909103577 instance=ExtResource("43_cjqg0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.106556, 0, 33.72248)
+script = SubResource("GDScript_ids8r")
+
+[node name="MeshInstance3D" parent="SmrdljiviBezeg" index="0" unique_id=1893549]
+mesh = SubResource("ArrayMesh_0loja")
+
+[node name="Area3D" parent="SmrdljiviBezeg" index="1" unique_id=150169033]
+transform = Transform3D(6.839145, 0, 0, 0, 6.839145, 0, 0, 0, 6.839145, 0, -0.43687993, 0)
+
+[node name="kocka" parent="SmrdljiviBezeg" unique_id=448988210 instance=ExtResource("9_j4bwh")]
+
+[node name="JesenskiPodlesek" parent="." unique_id=509629009 instance=ExtResource("43_cjqg0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -11.483398)
+
+[node name="MeshInstance3D" parent="JesenskiPodlesek" index="0" unique_id=1893549]
+mesh = SubResource("ArrayMesh_e755i")
+
+[node name="Area3D" parent="JesenskiPodlesek" index="1" unique_id=150169033]
+transform = Transform3D(5.8795094, 0, 0, 0, 5.8795094, 0, 0, 0, 5.8795094, 1.067688, -0.43687993, 0.5146656)
+
+[node name="kocka" parent="JesenskiPodlesek" unique_id=253507595 instance=ExtResource("9_j4bwh")]
+
+[node name="Gaber" parent="." unique_id=558343830 instance=ExtResource("43_cjqg0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20.994843, 0, 23.284435)
+
+[node name="MeshInstance3D" parent="Gaber" index="0" unique_id=1893549]
+mesh = SubResource("ArrayMesh_vchkt")
+
+[node name="CollisionShape3D" parent="Gaber/Area3D" parent_id_path=PackedInt32Array(558343830, 150169033) index="0" unique_id=1509536775]
+transform = Transform3D(10.441632, 0, 0, 0, 10.441632, 0, 0, 0, 10.441632, 0, 0, 0)
+
+[node name="Area3D2" type="Area3D" parent="Gaber" unique_id=994113367]
+transform = Transform3D(1.5724931, 0, 0, 0, 1.5724931, 0, 0, 0, 1.5724931, 48.419865, -0.43687993, -55.72001)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Gaber/Area3D2" unique_id=362226032]
+transform = Transform3D(10.441632, 0, 0, 0, 10.441632, 0, 0, 0, 10.441632, 0, 0, 0)
+shape = SubResource("SphereShape3D_xljpf")
+
+[node name="kocka" parent="Gaber" unique_id=396369130 instance=ExtResource("9_j4bwh")]
+
+[node name="Smarnica" parent="." unique_id=1372909337 instance=ExtResource("43_cjqg0")]
+transform = Transform3D(0.26108074, 0, 0, 0, 0.26108074, 0, 0, 0, 0.26108074, -39.1109, 0, 0)
+
+[node name="Area3D" parent="Smarnica" index="1" unique_id=150169033]
+transform = Transform3D(35.354298, 0, 0, 0, 35.354298, 0, 0, 0, 35.354298, 0, -0.43687993, 0)
+
+[node name="kocka" parent="Smarnica" unique_id=644741052 instance=ExtResource("9_j4bwh")]
+transform = Transform3D(4.9, 0, 0, 0, 4.9, 0, 0, 0, 4.9, 0, 7.6604652, 0)
+
+[node name="ProtoController" parent="." unique_id=785542806 instance=ExtResource("8_85g3d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.87365, -0.015081942, 0.44604683)
+
+[node name="Camera3D" parent="ProtoController/Head" index="0"]
+fov = 50.0
+
+[node name="Tla" type="StaticBody3D" parent="." unique_id=1618116805]
+transform = Transform3D(4.879475, 0, 0, 0, 4.879475, 0, 0, 0, 4.879475, 0, -1.398049, 0)
+
+[node name="tla_MeshInstance3D" type="MeshInstance3D" parent="Tla" unique_id=1276630722]
+
+[node name="tla_CollisionShape3D" type="CollisionShape3D" parent="Tla" unique_id=1036453257]
+transform = Transform3D(4.861927, 0, 0, 0, 4.861927, 0, 0, 0, 4.861927, 0, -91.03984, 0)
+shape = SubResource("ConvexPolygonShape3D_7iui7")
+
+[node name="tla_mesh" parent="Tla" unique_id=834141132 instance=ExtResource("6_muem4")]
+transform = Transform3D(1.0028243, 0, 0, 0, 1.0028243, 0, 0, 0, 1.0028243, 0, 0, 0)
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1864792197]
+environment = SubResource("Environment_jkv2x")
+camera_attributes = SubResource("CameraAttributesPractical_jkv2x")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=339137372]
+transform = Transform3D(-0.99139696, 0.113353625, -0.06544471, 2.780595e-08, 0.49999994, 0.86602545, 0.13088948, 0.858575, -0.49569842, 0, 101.22486, 0)
+light_energy = 0.5
+light_angular_distance = 6.03
+shadow_enabled = true
+shadow_opacity = 0.5
+shadow_blur = 10.0
+directional_shadow_max_distance = 8267.5
+
+[node name="GameManager" type="Node" parent="." unique_id=1287836430]
+script = ExtResource("5_tbgi4")
+
+[node name="Timer" type="Timer" parent="." unique_id=1246966639]
+
+[node name="ControlPanel" type="Control" parent="." unique_id=1370213331]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 1
+theme = ExtResource("20_j8jky")
+
+[node name="PanelKonec" type="Panel" parent="ControlPanel" unique_id=1366515194]
+process_mode = 3
+z_index = 1
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -174.99997
+offset_top = -103.0
+offset_right = 175.0
+offset_bottom = 103.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("29_qkpxi")
+
+[node name="PanelDeathText" type="Label" parent="ControlPanel/PanelKonec" unique_id=1357084913]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -145.0
+offset_top = -31.0
+offset_right = 145.0
+offset_bottom = -1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 23
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ButtonDa" type="Button" parent="ControlPanel/PanelKonec" unique_id=391142023]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -35.749985
+offset_top = -88.47223
+offset_right = 35.750015
+offset_bottom = -13.0
+grow_horizontal = 2
+grow_vertical = 0
+icon = ExtResource("38_5he1u")
+flat = true
+expand_icon = true
+
+[node name="LabelDa" type="Label" parent="ControlPanel/PanelKonec/ButtonDa" unique_id=2055945828]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -15.0
+offset_right = 20.0
+offset_bottom = 15.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(18.892157, 18.892157, 18.892157, 1)
+theme_override_font_sizes/font_size = 16
+text = "Da"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="PanelIzberiDN" type="Panel" parent="ControlPanel" unique_id=1483973435]
+z_index = -2
+layout_mode = 0
+offset_left = 525.0
+offset_top = 226.0
+offset_right = 943.0
+offset_bottom = 461.0
+theme = ExtResource("29_qkpxi")
+
+[node name="LabelIzberiDN" type="Label" parent="ControlPanel/PanelIzberiDN" unique_id=93856199]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -93.5
+offset_top = -44.0
+offset_right = 203.5
+offset_bottom = 3.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.2509804, 0.16078432, 0.10980392, 1)
+theme_override_font_sizes/font_size = 22
+text = "Ali je to iskana rastlina?"
+
+[node name="AspectRatioContainer" type="AspectRatioContainer" parent="ControlPanel/PanelIzberiDN" unique_id=1545189648]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = -318.0
+offset_top = -184.0
+offset_right = 80.0
+offset_bottom = 184.0
+grow_vertical = 2
+alignment_horizontal = 0
+alignment_vertical = 0
+
+[node name="VideoStreamPlayer" type="VideoStreamPlayer" parent="ControlPanel/PanelIzberiDN/AspectRatioContainer" unique_id=536209208]
+material = SubResource("ShaderMaterial_dp3eg")
+layout_mode = 2
+autoplay = true
+expand = true
+loop = true
+
+[node name="Control" type="Control" parent="ControlPanel/PanelIzberiDN" unique_id=1041806014]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -525.0
+offset_top = -227.0
+offset_right = 209.0
+offset_bottom = 187.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ButtonDa" type="Button" parent="ControlPanel/PanelIzberiDN" unique_id=257910348]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -61.5
+offset_top = -121.0
+offset_right = 13.5
+offset_bottom = -46.0
+grow_horizontal = 2
+grow_vertical = 0
+icon = ExtResource("38_5he1u")
+flat = true
+expand_icon = true
+
+[node name="LabelDa" type="Label" parent="ControlPanel/PanelIzberiDN/ButtonDa" unique_id=1261673670]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -15.0
+offset_right = 20.0
+offset_bottom = 15.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 16
+text = "Da"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ButtonNe" type="Button" parent="ControlPanel/PanelIzberiDN" unique_id=595265495]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -1.0
+offset_top = -0.5
+offset_right = 73.0
+offset_bottom = 69.5
+grow_horizontal = 2
+grow_vertical = 2
+icon = ExtResource("38_5he1u")
+flat = true
+expand_icon = true
+
+[node name="LabelNe" type="Label" parent="ControlPanel/PanelIzberiDN/ButtonNe" unique_id=1135856885]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -15.0
+offset_right = 20.0
+offset_bottom = 18.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 16
+text = "Ne"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="PanelPoisciRastlino" type="Panel" parent="ControlPanel" unique_id=1831486265]
+layout_mode = 1
+offset_right = 208.0
+offset_bottom = 80.0
+
+[node name="TextPoisciRastlino" type="Label" parent="ControlPanel/PanelPoisciRastlino" unique_id=865342677]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -56.75
+offset_top = -19.5
+offset_right = 56.75
+offset_bottom = 19.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 20
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="LabelPritisni" type="Label" parent="ControlPanel" unique_id=738609992]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -269.5
+offset_top = -118.0
+offset_right = 269.5
+offset_bottom = -62.0
+grow_horizontal = 2
+grow_vertical = 0
+size_flags_horizontal = 4
+theme_override_font_sizes/font_size = 20
+text = "Klikni na zaslon in premikaj miško!"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="PanelTocke" type="Panel" parent="ControlPanel" unique_id=1797290855]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -205.0
+offset_bottom = 80.0
+grow_horizontal = 0
+
+[node name="TextTocke" type="Label" parent="ControlPanel/PanelTocke" unique_id=926321000]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -90.0
+offset_top = -19.0
+offset_right = 90.0
+offset_bottom = 19.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 20
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ControlPomoc" type="Control" parent="ControlPanel" unique_id=1853698419]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ButtonClosePomoc" type="Button" parent="ControlPanel" unique_id=1661570397]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -84.540985
+offset_top = -35.75
+offset_right = 84.540985
+offset_bottom = 35.75
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 8
+size_flags_vertical = 8
+size_flags_stretch_ratio = 0.0
+theme_override_font_sizes/font_size = 44
+theme_override_styles/normal = SubResource("StyleBoxFlat_2cjbq")
+theme_override_styles/hover = SubResource("StyleBoxFlat_chjal")
+text = "Igraj"
+autowrap_trim_flags = 0
+
+[node name="PanelOpisRastline" type="Panel" parent="ControlPanel" unique_id=319103877]
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -479.0
+offset_top = -229.0
+offset_right = 479.0
+offset_bottom = 267.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+theme = SubResource("Theme_0ld40")
+theme_override_styles/panel = SubResource("StyleBoxTexture_muem4")
+
+[node name="LabelOpisRastline" type="Label" parent="ControlPanel/PanelOpisRastline" unique_id=1242384129]
+custom_minimum_size = Vector2(257, 257)
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 184.0
+offset_top = -114.5
+offset_right = 459.0
+offset_bottom = 142.5
+grow_vertical = 2
+size_flags_horizontal = 0
+theme = SubResource("Theme_jkv2x")
+theme_override_colors/font_color = Color(0.14600512, 0.10781338, 2.4065375e-08, 1)
+theme_override_font_sizes/font_size = 18
+vertical_alignment = 1
+autowrap_mode = 3
+script = SubResource("GDScript_ya4ey")
+
+[node name="TextureRect" type="TextureRect" parent="ControlPanel/PanelOpisRastline" unique_id=1767934029]
+layout_mode = 1
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = -459.0
+offset_top = -118.0
+offset_right = -185.0
+offset_bottom = 146.0
+grow_horizontal = 0
+grow_vertical = 2
+expand_mode = 4
+stretch_mode = 5
+script = SubResource("GDScript_muem4")
+
+[node name="LabelImeRastline" type="Label" parent="ControlPanel/PanelOpisRastline" unique_id=385869614]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -70.0
+offset_top = 55.0
+offset_right = 70.0
+offset_bottom = 85.0
+grow_horizontal = 2
+theme_override_colors/font_color = Color(0.14509805, 0.105882354, 0, 1)
+theme_override_font_sizes/font_size = 29
+horizontal_alignment = 1
+
+[node name="Control" type="Control" parent="ControlPanel/PanelOpisRastline" unique_id=366797818]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -76.0
+offset_top = -75.0
+offset_right = 76.0
+offset_bottom = 75.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ButtonPuscicaLevo" type="Button" parent="ControlPanel/PanelOpisRastline" unique_id=670889858]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 54.0
+offset_top = -53.005524
+offset_right = 158.0
+offset_bottom = 53.005524
+grow_vertical = 2
+theme = ExtResource("20_j8jky")
+icon = ExtResource("38_0loja")
+flat = true
+expand_icon = true
+
+[node name="ButtonPuscicaDesno" type="Button" parent="ControlPanel/PanelOpisRastline" unique_id=210213571]
+layout_mode = 1
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = -165.73407
+offset_top = -51.0
+offset_right = -45.691467
+offset_bottom = 53.0
+grow_horizontal = 0
+grow_vertical = 2
+icon = ExtResource("29_j8jky")
+flat = true
+expand_icon = true
+
+[node name="ButtonZapriOpis" type="Button" parent="ControlPanel/PanelOpisRastline" unique_id=261216964]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -111.0
+offset_top = 49.0
+offset_right = -67.86609
+offset_bottom = 93.0
+grow_horizontal = 0
+icon = ExtResource("38_ids8r")
+flat = true
+icon_alignment = 1
+expand_icon = true
+
+[node name="PanelInv" type="Panel" parent="ControlPanel" unique_id=1803503058]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -329.0
+offset_top = -225.5
+offset_right = 329.0
+offset_bottom = 225.5
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("29_qkpxi")
+
+[node name="Control" type="Control" parent="ControlPanel/PanelInv" unique_id=475942625]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -250.0
+offset_top = -106.5
+offset_right = 238.0
+offset_bottom = 92.5
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ButtonZapriInv" type="Button" parent="ControlPanel/PanelInv" unique_id=706940493]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -103.0
+offset_top = 46.0
+offset_right = -59.86609
+offset_bottom = 90.0
+grow_horizontal = 0
+icon = ExtResource("38_ids8r")
+flat = true
+icon_alignment = 1
+expand_icon = true
+
+[node name="ButtonInvLevo" type="Button" parent="ControlPanel/PanelInv" unique_id=250480191]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 29.0
+offset_top = -51.0
+offset_right = 135.0
+offset_bottom = 55.0
+grow_vertical = 2
+icon = ExtResource("38_0loja")
+flat = true
+icon_alignment = 1
+expand_icon = true
+
+[node name="ButtonInvDesno" type="Button" parent="ControlPanel/PanelInv" unique_id=948366055]
+layout_mode = 1
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = -136.0
+offset_top = -62.0
+offset_right = -12.0
+offset_bottom = 62.0
+grow_horizontal = 0
+grow_vertical = 2
+icon = ExtResource("29_j8jky")
+flat = true
+icon_alignment = 1
+expand_icon = true
+
+[node name="ButtonPomoc" type="Button" parent="ControlPanel" unique_id=416427517]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -88.0
+offset_top = 96.0
+offset_right = -24.0
+offset_bottom = 160.0
+grow_horizontal = 0
+focus_mode = 0
+theme = ExtResource("29_qkpxi")
+icon = ExtResource("36_fuf3a")
+icon_alignment = 1
+expand_icon = true
+
+[node name="ButtonOpis" type="Button" parent="ControlPanel" unique_id=750927981]
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 0
+offset_left = 24.0
+offset_top = 176.0
+offset_right = 88.0
+offset_bottom = 240.0
+focus_mode = 0
+theme = ExtResource("29_qkpxi")
+icon = ExtResource("33_dgi5k")
+icon_alignment = 1
+expand_icon = true
+
+[node name="ButtonInv" type="Button" parent="ControlPanel" unique_id=2107039864]
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 0
+offset_left = 24.0
+offset_top = 90.0
+offset_right = 88.0
+offset_bottom = 154.0
+focus_mode = 0
+theme = ExtResource("29_qkpxi")
+text = "
+"
+icon = ExtResource("34_j8jky")
+icon_alignment = 1
+expand_icon = true
+
+[node name="PanelE" type="Panel" parent="ControlPanel" unique_id=1655437667]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 198.0
+offset_top = -156.0
+offset_right = 287.0
+offset_bottom = -92.0
+grow_vertical = 0
+theme = ExtResource("29_qkpxi")
+theme_override_styles/panel = SubResource("StyleBoxTexture_dp3eg")
+
+[node name="AspectRatioContainer" type="AspectRatioContainer" parent="ControlPanel/PanelE" unique_id=1205221100]
+layout_mode = 1
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = -249.0
+offset_top = -84.25
+offset_right = -80.5
+offset_bottom = 84.25
+grow_horizontal = 0
+grow_vertical = 2
+alignment_horizontal = 0
+alignment_vertical = 0
+
+[node name="VideoStreamPlayer" type="VideoStreamPlayer" parent="ControlPanel/PanelE/AspectRatioContainer" unique_id=1711571095]
+material = SubResource("ShaderMaterial_dp3eg")
+layout_mode = 2
+autoplay = true
+expand = true
+loop = true
+
+[node name="TextureRect" type="TextureRect" parent="ControlPanel/PanelE" unique_id=1005030720]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -27.5
+offset_top = -27.5
+offset_right = 27.5
+offset_bottom = 27.5
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("50_mlv25")
+expand_mode = 1
+
+[node name="PanelRez" type="Panel" parent="ControlPanel" unique_id=1700715762]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -71.685
+offset_top = 9.0
+offset_right = 71.685
+offset_bottom = 69.0
+grow_horizontal = 2
+theme = ExtResource("29_qkpxi")
+
+[node name="TimerRez" type="Timer" parent="ControlPanel/PanelRez" unique_id=2142714277]
+wait_time = 2.0
+one_shot = true
+
+[node name="LabelRez" type="Label" parent="ControlPanel/PanelRez" unique_id=716681490]
+custom_minimum_size = Vector2(11.57, 10)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -42.98999
+offset_top = -14.5
+offset_right = 42.98999
+offset_bottom = 14.5
+grow_horizontal = 2
+grow_vertical = 2
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="PanelKviz" type="Panel" parent="ControlPanel" unique_id=1120641599]
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -324.0
+offset_top = -221.0
+offset_right = 324.0
+offset_bottom = 221.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("29_qkpxi")
+
+[node name="LabelVprasanje" type="Label" parent="ControlPanel/PanelKviz" unique_id=1145068336]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -138.5
+offset_top = 72.0
+offset_right = 138.5
+offset_bottom = 126.0
+grow_horizontal = 2
+theme_override_font_sizes/font_size = 30
+text = "Vprašanje"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Odgovori" type="VBoxContainer" parent="ControlPanel/PanelKviz" unique_id=2035583856]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -254.0
+offset_top = -90.5
+offset_right = 62.0
+offset_bottom = 138.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 19
+alignment = 1
+
+[node name="Odg1" type="Control" parent="ControlPanel/PanelKviz/Odgovori" unique_id=862420119]
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+size_flags_horizontal = 0
+
+[node name="ButtonA" type="Button" parent="ControlPanel/PanelKviz/Odgovori/Odg1" unique_id=871644958]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_top = -47.0
+offset_right = 94.0
+offset_bottom = 47.0
+grow_vertical = 2
+icon = ExtResource("38_5he1u")
+flat = true
+icon_alignment = 1
+expand_icon = true
+
+[node name="LabelA" type="Label" parent="ControlPanel/PanelKviz/Odgovori/Odg1/ButtonA" unique_id=1520492707]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -15.0
+offset_right = 20.0
+offset_bottom = 15.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+text = "A"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="LabelOdgovor" type="Label" parent="ControlPanel/PanelKviz/Odgovori/Odg1" unique_id=1541629261]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 104.0
+offset_top = -15.0
+offset_right = 198.0
+offset_bottom = 15.0
+grow_vertical = 2
+theme = ExtResource("20_j8jky")
+theme_override_colors/font_color = Color(0.2509804, 0.16078432, 0.10980392, 1)
+text = "odgovor 1"
+vertical_alignment = 1
+
+[node name="Odg2" type="Control" parent="ControlPanel/PanelKviz/Odgovori" unique_id=1992906375]
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+size_flags_horizontal = 0
+
+[node name="ButtonB" type="Button" parent="ControlPanel/PanelKviz/Odgovori/Odg2" unique_id=370434198]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_top = -49.054947
+offset_right = 96.0
+offset_bottom = 49.054947
+grow_vertical = 2
+icon = ExtResource("38_5he1u")
+flat = true
+icon_alignment = 1
+expand_icon = true
+
+[node name="LabelB" type="Label" parent="ControlPanel/PanelKviz/Odgovori/Odg2/ButtonB" unique_id=716053852]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -15.0
+offset_right = 20.0
+offset_bottom = 15.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+text = "B"
+horizontal_alignment = 1
+
+[node name="LabelOdgovor2" type="Label" parent="ControlPanel/PanelKviz/Odgovori/Odg2/ButtonB" unique_id=541551777]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 104.0
+offset_top = -28.5
+offset_right = 287.0
+offset_bottom = 28.5
+grow_vertical = 2
+theme = ExtResource("20_j8jky")
+theme_override_colors/font_color = Color(0.2509804, 0.16078432, 0.10980392, 1)
+text = "odgovor 2"
+vertical_alignment = 1
+
+[node name="Odg3" type="Control" parent="ControlPanel/PanelKviz/Odgovori" unique_id=1550442056]
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+size_flags_horizontal = 0
+
+[node name="ButtonC" type="Button" parent="ControlPanel/PanelKviz/Odgovori/Odg3" unique_id=1323321540]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_top = -48.0
+offset_right = 96.0
+offset_bottom = 48.0
+grow_vertical = 2
+icon = ExtResource("38_5he1u")
+flat = true
+icon_alignment = 1
+expand_icon = true
+
+[node name="LabelC" type="Label" parent="ControlPanel/PanelKviz/Odgovori/Odg3/ButtonC" unique_id=1228396161]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -22.0
+offset_top = -13.0
+offset_right = 18.0
+offset_bottom = 17.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+text = "C"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="LabelOdgovor3" type="Label" parent="ControlPanel/PanelKviz/Odgovori/Odg3/ButtonC" unique_id=1451971838]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 104.0
+offset_top = -26.5
+offset_right = 300.0
+offset_bottom = 26.5
+grow_vertical = 2
+theme = ExtResource("20_j8jky")
+theme_override_colors/font_color = Color(0.2509804, 0.16078432, 0.10980392, 1)
+text = "odgovor 3"
+vertical_alignment = 1
+
+[node name="TextureRectESC" type="TextureRect" parent="ControlPanel" unique_id=687587345]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -73.35889
+offset_top = -67.0
+offset_right = -19.0
+offset_bottom = -16.0
+grow_horizontal = 0
+grow_vertical = 0
+texture = ExtResource("38_5he1u")
+expand_mode = 1
+
+[node name="LabelESC" type="Label" parent="ControlPanel/TextureRectESC" unique_id=550756759]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.000002
+offset_top = -15.0
+offset_right = 20.000002
+offset_bottom = 15.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 11
+text = "ESC"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Avdio" type="Node" parent="." unique_id=1332854470]
+
+[node name="Ambient" type="AudioStreamPlayer" parent="Avdio" unique_id=715932149]
+stream = ExtResource("49_j2jfr")
+volume_db = -15.0
+autoplay = true
+
+[node name="Stopinje" type="AudioStreamPlayer" parent="Avdio" unique_id=1239079081]
+stream = ExtResource("50_j2jfr")
+volume_db = -15.0
+autoplay = true
+
+[node name="Izbor" type="AudioStreamPlayer" parent="Avdio" unique_id=1523052586]
+volume_db = -80.0
+
+[node name="Narobe" type="AudioStreamPlayer" parent="Avdio" unique_id=684411741]
+stream = ExtResource("51_bu4jf")
+
+[node name="Pravilno" type="AudioStreamPlayer" parent="Avdio" unique_id=1242948767]
+stream = ExtResource("52_bu4jf")
+
+[node name="Pridobitev" type="AudioStreamPlayer" parent="Avdio" unique_id=336513155]
+stream = ExtResource("52_o7ddy")
+
+[node name="Zmaga" type="AudioStreamPlayer" parent="Avdio" unique_id=942531047]
+stream = ExtResource("71_gdvew")
+
+[node name="Poraz" type="AudioStreamPlayer" parent="Avdio" unique_id=2133146679]
+stream = ExtResource("72_kjtvk")
+
+[connection signal="pressed" from="ControlPanel/PanelKonec/ButtonDa" to="ControlPanel/PanelKonec" method="_on_button_pressed"]
+[connection signal="pressed" from="ControlPanel/PanelIzberiDN/ButtonDa" to="ControlPanel/PanelIzberiDN" method="_on_button_da_pressed"]
+[connection signal="pressed" from="ControlPanel/PanelIzberiDN/ButtonNe" to="ControlPanel/PanelIzberiDN" method="_on_button_ne_pressed"]
+[connection signal="pressed" from="ControlPanel/PanelOpisRastline/ButtonPuscicaLevo" to="ControlPanel/PanelOpisRastline" method="_on_button_puscica_levo_pressed"]
+[connection signal="pressed" from="ControlPanel/PanelOpisRastline/ButtonPuscicaDesno" to="ControlPanel/PanelOpisRastline" method="_on_button_puscica_desno_pressed"]
+[connection signal="pressed" from="ControlPanel/PanelOpisRastline/ButtonZapriOpis" to="ControlPanel/PanelOpisRastline" method="_on_button_zapri_opis_pressed"]
+[connection signal="pressed" from="ControlPanel/PanelInv/ButtonZapriInv" to="ControlPanel/PanelInv" method="_on_button_zapri_inv_pressed"]
+[connection signal="pressed" from="ControlPanel/PanelInv/ButtonInvLevo" to="ControlPanel/PanelInv" method="_on_button_inv_levo_pressed"]
+[connection signal="pressed" from="ControlPanel/PanelInv/ButtonInvDesno" to="ControlPanel/PanelInv" method="_on_button_inv_desno_pressed"]
+[connection signal="pressed" from="ControlPanel/ButtonOpis" to="ControlPanel/PanelOpisRastline" method="_on_button_opis_pressed"]
+[connection signal="pressed" from="ControlPanel/ButtonInv" to="ControlPanel/PanelInv" method="_on_button_inv_pressed"]
+[connection signal="pressed" from="ControlPanel/PanelKviz/Odgovori/Odg1/ButtonA" to="ControlPanel/PanelKviz" method="_on_button_a_pressed"]
+[connection signal="pressed" from="ControlPanel/PanelKviz/Odgovori/Odg2/ButtonB" to="ControlPanel/PanelKviz" method="_on_button_b_pressed"]
+[connection signal="pressed" from="ControlPanel/PanelKviz/Odgovori/Odg3/ButtonC" to="ControlPanel/PanelKviz" method="_on_button_c_pressed"]
+
+[editable path="CrniBezeg"]
+[editable path="Cemaz"]
+[editable path="SmrdljiviBezeg"]
+[editable path="JesenskiPodlesek"]
+[editable path="Gaber"]
+[editable path="Smarnica"]
+[editable path="ProtoController"]
