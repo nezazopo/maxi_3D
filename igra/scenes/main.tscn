@@ -1,21 +1,75 @@
 [gd_scene format=3 uid="uid://b55hhny07f05t"]
 
+[ext_resource type="Script" uid="uid://cr8rutrfrxui7" path="res://scripts/scripts_panel/panel_inv.gd" id="2_fv21b"]
+[ext_resource type="VideoStream" uid="uid://cph28s11iehcr" path="res://assets/rastline/dob/dob_video0000-0125(1).ogv" id="2_kjtvk"]
+[ext_resource type="Script" uid="uid://co48yrv5dxpjr" path="res://scripts/scripts_rastline/bezeg.gd" id="2_od4ux"]
+[ext_resource type="Script" uid="uid://pqiesr13jypn" path="res://scenes/smarnica.gd" id="2_ro3en"]
+[ext_resource type="Script" uid="uid://cm35tpmjlhwmm" path="res://scripts/scripts_rastline/dob.gd" id="3_jscy8"]
+[ext_resource type="VideoStream" uid="uid://cph4xkt5re653" path="res://assets/rastline/bezeg/bezeg_video0050-0175.ogv" id="3_xljpf"]
+[ext_resource type="Texture2D" uid="uid://bukktr3wdsf3" path="res://assets/rastline/smarnica/Convallaria_majalis_-_Köhler–s_Medizinal-Pflanzen-045.jpg" id="4_1epgm"]
+[ext_resource type="Texture2D" uid="uid://c1c2r7wdpr4mw" path="res://assets/rastline/bezeg/Sambucus_nigra_RF.jpg" id="4_og1vs"]
+[ext_resource type="Texture2D" uid="uid://c2fd7ehfcg3pe" path="res://assets/rastline/bezeg/Sambucus_nigra2.jpg" id="5_2wyq8"]
+[ext_resource type="Texture2D" uid="uid://gh6ou32a1swx" path="res://assets/rastline/smarnica/Convallaria_majalis_kz05.jpg" id="5_152kg"]
+[ext_resource type="Script" uid="uid://h1odmwux86h6" path="res://scripts/scripts_rastline/cemaz.gd" id="5_pm3ni"]
 [ext_resource type="Script" uid="uid://dmnm30uihfj4r" path="res://scripts/game_manager.gd" id="5_tbgi4"]
+[ext_resource type="Texture2D" uid="uid://duydurnf21q5v" path="res://assets/rastline/dob/Quercus_robur.jpg" id="5_yq6so"]
+[ext_resource type="Texture2D" uid="uid://c08etj2lqpjjn" path="res://assets/rastline/dob/Duby_nad_Pozorkou_I.jpg" id="6_fv21b"]
 [ext_resource type="PackedScene" uid="uid://uvxvo7svjy2o" path="res://assets/modeli/tla.blend" id="6_muem4"]
+[ext_resource type="Texture2D" uid="uid://b7tf03h7s2fv" path="res://assets/rastline/smarnica/smarnica_list.jpg" id="6_r4e17"]
+[ext_resource type="Script" uid="uid://dqtr78135l4ej" path="res://scripts/scripts_rastline/vprasanje.gd" id="6_txyw0"]
+[ext_resource type="Texture2D" uid="uid://xel8ukbllc15" path="res://assets/rastline/cemaz/cemaz.jpg" id="7_2wyq8"]
+[ext_resource type="Script" uid="uid://cwti87s0mkmid" path="res://scripts/scripts_rastline/odgovor.gd" id="7_vc5cj"]
 [ext_resource type="PackedScene" uid="uid://bs72ogkvdd7d6" path="res://addons/proto_controller/proto_controller.tscn" id="8_85g3d"]
-[ext_resource type="PackedScene" uid="uid://bhdfjfmjqfem4" path="res://assets/modeli/maxi3d/kocka.blend" id="9_j4bwh"]
+[ext_resource type="Texture2D" uid="uid://dqys536lb2mr3" path="res://assets/rastline/cemaz/Allium_ursinum_Bluete01.jpg" id="9_vxglm"]
+[ext_resource type="Script" uid="uid://bpai3xktmgbr7" path="res://scripts/scripts_panel/panel_poisci_rastlino.gd" id="10_a8y0u"]
+[ext_resource type="Script" uid="uid://dsfjwrl0b5oj4" path="res://scripts/scripts_panel/panel_tocke.gd" id="11_yc10j"]
+[ext_resource type="Texture2D" uid="uid://fmic0rcss7p1" path="res://assets/rastline/cemaz/cemaz_list.jpg" id="12_xrs0c"]
+[ext_resource type="Texture2D" uid="uid://klu75cta44u2" path="res://assets/teksture/list.png" id="13_dp3eg"]
+[ext_resource type="Texture2D" uid="uid://co17md43nai3c" path="res://assets/rastline/dob/relief-texture-brown-bark-tree-close-up.jpg" id="14_a82wo"]
+[ext_resource type="Script" uid="uid://coc4kiauwdl4y" path="res://scripts/scripts_panel/label_pritisni.gd" id="14_jkv2x"]
+[ext_resource type="Script" uid="uid://d25f18nfp6bl6" path="res://scripts/scripts_panel/panel_izberi_dn.gd" id="14_jscy8"]
+[ext_resource type="Texture2D" uid="uid://dkuiqnjk1mprd" path="res://assets/rastline/bezeg/Sambucus_nigra_004.jpg" id="16_dnhof"]
 [ext_resource type="Shader" uid="uid://cygrwf1o5r8kp" path="res://main.gdshader" id="16_muem4"]
+[ext_resource type="Script" uid="uid://f8uifoal7oko" path="res://scripts/scripts_panel/panel_uvod.gd" id="16_pm3ni"]
+[ext_resource type="Script" uid="uid://n7ufouy6utr1" path="res://scripts/scripts_panel/panel_opis_rastline.gd" id="17_y6deb"]
+[ext_resource type="VideoStream" uid="uid://do65dlcjgydks" path="res://assets/rastline/cemaz/cemaz_video0000-0125.ogv" id="17_ygd8o"]
+[ext_resource type="Script" uid="uid://ddc87cpseu6vn" path="res://scripts/scripts_panel/panel_konec.gd" id="20_2wyq8"]
 [ext_resource type="Theme" uid="uid://tfhdn236x6mx" path="res://theme1.tres" id="20_j8jky"]
+[ext_resource type="Texture2D" uid="uid://btokx542ndcaw" path="res://assets/rastline/smrdljivi bezeg/IMG_79057207744.jpg" id="21_augu2"]
+[ext_resource type="Texture2D" uid="uid://dln2feowkkfo0" path="res://assets/rastline/cemaz/Photo_of_Allium_Ursinum,_wild_garlic,_north-west_Hampshire,_UK,_May_2014.jpg" id="21_j4bwh"]
+[ext_resource type="Texture2D" uid="uid://b7g7bgm11lwko" path="res://assets/rastline/smrdljivi bezeg/Sambucus_ebulus_bgiu.jpg" id="22_tm6hj"]
+[ext_resource type="Texture2D" uid="uid://ksoot0pxprr7" path="res://assets/rastline/smrdljivi bezeg/Sureau_hieble_(4).jpg" id="23_kf5aa"]
+[ext_resource type="VideoStream" uid="uid://cqt4fvn77ejvl" path="res://assets/rastline/smrdljivi bezeg/smrdljivi_bezeg_video0000-0125.ogv" id="23_ygd8o"]
+[ext_resource type="Texture2D" uid="uid://c262xyil78jcr" path="res://assets/ikone/sukaj.png" id="24_c6pm6"]
+[ext_resource type="Script" uid="uid://boo2piyrc7qso" path="res://scripts/scripts_rastline/jesenski_podlesek.gd" id="25_e755i"]
+[ext_resource type="Texture2D" uid="uid://chjciqgrynebr" path="res://assets/rastline/jesenski podlesek/goranh-autumn-crocus-4495455.jpg" id="26_ro3en"]
+[ext_resource type="Texture2D" uid="uid://bktig406pdiwf" path="res://assets/rastline/jesenski podlesek/mabelamber-crocus-3086733.jpg" id="28_e755i"]
+[ext_resource type="VideoStream" uid="uid://dyv7k2ow4y4v2" path="res://assets/rastline/jesenski podlesek/jesenskipodlesek_video.ogv" id="28_j4bwh"]
+[ext_resource type="Texture2D" uid="uid://l8ml0r6jyukq" path="res://assets/rastline/jesenski podlesek/20130305172646-8f7dae8c.jpg" id="28_xhfw6"]
 [ext_resource type="Texture2D" uid="uid://ct62s3pnqy73u" path="res://assets/ikone/puscice_desno_white.png" id="29_j8jky"]
 [ext_resource type="Theme" uid="uid://bfwlny1oxbfb7" path="res://theme2.tres" id="29_qkpxi"]
+[ext_resource type="Script" uid="uid://b1qwmnwgt4ipb" path="res://scripts/scripts_rastline/gaber.gd" id="30_ro3en"]
+[ext_resource type="Texture2D" uid="uid://chja5kd1waxu8" path="res://assets/rastline/gaber/Carpinus_betulus_28.webp" id="31_1epgm"]
+[ext_resource type="Texture2D" uid="uid://15o5jblhbdjt" path="res://assets/rastline/gaber/Carpinus_betulus_bark_Křivoklátsko.jpg" id="32_152kg"]
 [ext_resource type="Texture2D" uid="uid://mltsmea480lf" path="res://assets/ikone/knjiga.png" id="33_dgi5k"]
+[ext_resource type="Texture2D" uid="uid://dkcffn74ovpw5" path="res://assets/rastline/gaber/Carpinus_betulus_-_Hunsrück_001.jpg" id="33_r4e17"]
 [ext_resource type="Texture2D" uid="uid://bpfuspbc5kd6s" path="res://assets/ikone/backpack_white.png" id="34_j8jky"]
+[ext_resource type="VideoStream" uid="uid://c7sebvdbb1lgh" path="res://assets/rastline/gaber/gaber_video0050-0175(2).ogv" id="34_ksmap"]
 [ext_resource type="Texture2D" uid="uid://blw2cp3yx8olm" path="res://assets/ikone/pomoc.png" id="36_fuf3a"]
+[ext_resource type="PackedScene" uid="uid://dab71v2e3ngm2" path="res://assets/modeli/gaber_KONCNI.blend" id="37_j4bwh"]
 [ext_resource type="Texture2D" uid="uid://dpffi5gd1fuj7" path="res://assets/ikone/puscice_levo_white.png" id="38_0loja"]
 [ext_resource type="Texture2D" uid="uid://bin600i5hs484" path="res://assets/ikone/tipka.png" id="38_5he1u"]
 [ext_resource type="Texture2D" uid="uid://ciffugmgniicq" path="res://assets/ikone/kriz.png" id="38_ids8r"]
+[ext_resource type="Texture2D" uid="uid://bwfo6hi8bhn8c" path="res://assets/ikone/puscice_white.png" id="38_pibwh"]
+[ext_resource type="VideoStream" uid="uid://ccdyk7d0a30w3" path="res://assets/rastline/smarnica/smarnica_video0000-0125.ogv" id="38_xljpf"]
 [ext_resource type="PackedScene" uid="uid://cjbthrjnggv8r" path="res://scenes/rastlina.tscn" id="43_cjqg0"]
+[ext_resource type="Script" uid="uid://bwh84wuimnie6" path="res://scripts/scripts_panel/panel_kviz.gd" id="44_vc5cj"]
+[ext_resource type="PackedScene" uid="uid://dy8iiauqv2jhj" path="res://assets/modeli/bezeg_veja_png.blend" id="45_j4bwh"]
+[ext_resource type="PackedScene" uid="uid://bsox8a6cug8xo" path="res://assets/modeli/smrdljivibezeg_trop2.gltf" id="46_txyw0"]
+[ext_resource type="PackedScene" uid="uid://cdxc6k55oo7um" path="res://assets/modeli/cemaz_trop.gltf" id="46_vc5cj"]
+[ext_resource type="PackedScene" uid="uid://dpb3g62t28ddy" path="res://assets/modeli/jesenskipodlesek_star_trop.blend" id="48_nvyfr"]
 [ext_resource type="AudioStream" uid="uid://53doggbqu46k" path="res://assets/avdio/soundreality-birds-forest-nature-445379.mp3" id="49_j2jfr"]
+[ext_resource type="PackedScene" uid="uid://68ytruwkt85o" path="res://assets/modeli/smarnica_koncna.blend" id="49_ty1g6"]
 [ext_resource type="AudioStream" uid="uid://b2u0bp2jcd3th" path="res://assets/avdio/joentnt-walk-on-grass-3-291986.mp3" id="50_j2jfr"]
 [ext_resource type="Texture2D" uid="uid://ddnhbbyr1r5jm" path="res://assets/ikone/tipkaEnter.svg" id="50_mlv25"]
 [ext_resource type="AudioStream" uid="uid://c1la3nai3u6ne" path="res://assets/avdio/miraclei-sample_error_fail01_kofi_by_miraclei-360129.mp3" id="51_bu4jf"]
@@ -23,35 +77,506 @@
 [ext_resource type="AudioStream" uid="uid://dt85c0qiicram" path="res://assets/avdio/yodguard-item-pickup-3-540193.mp3" id="52_o7ddy"]
 [ext_resource type="AudioStream" uid="uid://dg76gh8yd7u7d" path="res://assets/avdio/bithuh-pop-win-casino-winning-398059.mp3" id="71_gdvew"]
 [ext_resource type="AudioStream" uid="uid://h1evlj75ntap" path="res://assets/avdio/universfield-marimba-game-over-250960.mp3" id="72_kjtvk"]
+[ext_resource type="PackedScene" uid="uid://gjhro3icngl5" path="res://assets/modeli/dob_koncni.blend" id="77_ksmap"]
+
+[sub_resource type="Resource" id="Resource_xljpf"]
+script = ExtResource("7_vc5cj")
+besedilo = "Rdeče in oranžne."
+metadata/_custom_type_script = "uid://cwti87s0mkmid"
+
+[sub_resource type="Resource" id="Resource_j4bwh"]
+script = ExtResource("7_vc5cj")
+besedilo = "Bele in rumene."
+metadata/_custom_type_script = "uid://cwti87s0mkmid"
+
+[sub_resource type="Resource" id="Resource_ksmap"]
+script = ExtResource("7_vc5cj")
+pravilno = true
+besedilo = "Modre in črne. "
+metadata/_custom_type_script = "uid://cwti87s0mkmid"
+
+[sub_resource type="Resource" id="Resource_ygd8o"]
+script = ExtResource("6_txyw0")
+besedilo = "Katere barve so jagode bezga?"
+odgovori = Array[ExtResource("7_vc5cj")]([SubResource("Resource_xljpf"), SubResource("Resource_j4bwh"), SubResource("Resource_ksmap")])
+metadata/_custom_type_script = "uid://dqtr78135l4ej"
+
+[sub_resource type="Resource" id="Resource_2s0kr"]
+script = ExtResource("7_vc5cj")
+besedilo = "Iz listov."
+metadata/_custom_type_script = "uid://cwti87s0mkmid"
+
+[sub_resource type="Resource" id="Resource_2tiby"]
+script = ExtResource("7_vc5cj")
+besedilo = "Iz jagod."
+metadata/_custom_type_script = "uid://cwti87s0mkmid"
+
+[sub_resource type="Resource" id="Resource_xaipn"]
+script = ExtResource("7_vc5cj")
+pravilno = true
+besedilo = "Iz cvetov."
+metadata/_custom_type_script = "uid://cwti87s0mkmid"
+
+[sub_resource type="Resource" id="Resource_1m7le"]
+script = ExtResource("6_txyw0")
+besedilo = "Iz katerega dela rastline je šabesa?"
+odgovori = Array[ExtResource("7_vc5cj")]([SubResource("Resource_2s0kr"), SubResource("Resource_2tiby"), SubResource("Resource_xaipn")])
+metadata/_custom_type_script = "uid://dqtr78135l4ej"
+
+[sub_resource type="Resource" id="Resource_ndrjj"]
+script = ExtResource("7_vc5cj")
+pravilno = true
+besedilo = "Evropi. "
+metadata/_custom_type_script = "uid://cwti87s0mkmid"
+
+[sub_resource type="Resource" id="Resource_ow8of"]
+script = ExtResource("7_vc5cj")
+besedilo = " Aziji."
+metadata/_custom_type_script = "uid://cwti87s0mkmid"
+
+[sub_resource type="Resource" id="Resource_qqwal"]
+script = ExtResource("7_vc5cj")
+besedilo = "Južni Ameriki"
+metadata/_custom_type_script = "uid://cwti87s0mkmid"
+
+[sub_resource type="Resource" id="Resource_hj4tt"]
+script = ExtResource("6_txyw0")
+besedilo = "Na kateremu kontinentu je avtohton?"
+odgovori = Array[ExtResource("7_vc5cj")]([SubResource("Resource_ndrjj"), SubResource("Resource_ow8of"), SubResource("Resource_qqwal")])
+metadata/_custom_type_script = "uid://dqtr78135l4ej"
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_c571f"]
+radius = 0.5056173
+
+[sub_resource type="Resource" id="Resource_kqx4a"]
+script = ExtResource("7_vc5cj")
+besedilo = "Na suhih tleh, na samem."
+metadata/_custom_type_script = "uid://cwti87s0mkmid"
+
+[sub_resource type="Resource" id="Resource_pfcs8"]
+script = ExtResource("7_vc5cj")
+besedilo = "Na tleh, bogatih z dušikom."
+metadata/_custom_type_script = "uid://cwti87s0mkmid"
+
+[sub_resource type="Resource" id="Resource_50d7c"]
+script = ExtResource("7_vc5cj")
+pravilno = true
+besedilo = "Na vlažnih tleh, v nižinskih gozdovih. "
+metadata/_custom_type_script = "uid://cwti87s0mkmid"
+
+[sub_resource type="Resource" id="Resource_ruytr"]
+script = ExtResource("6_txyw0")
+besedilo = "Na kakšnih tleh raste?"
+odgovori = Array[ExtResource("7_vc5cj")]([SubResource("Resource_kqx4a"), SubResource("Resource_pfcs8"), SubResource("Resource_50d7c")])
+metadata/_custom_type_script = "uid://dqtr78135l4ej"
+
+[sub_resource type="Resource" id="Resource_la3dr"]
+script = ExtResource("7_vc5cj")
+pravilno = true
+besedilo = "Želod."
+metadata/_custom_type_script = "uid://cwti87s0mkmid"
+
+[sub_resource type="Resource" id="Resource_hcsi8"]
+script = ExtResource("7_vc5cj")
+besedilo = "Oreh."
+metadata/_custom_type_script = "uid://cwti87s0mkmid"
+
+[sub_resource type="Resource" id="Resource_wi1le"]
+script = ExtResource("7_vc5cj")
+besedilo = "Žir."
+metadata/_custom_type_script = "uid://cwti87s0mkmid"
+
+[sub_resource type="Resource" id="Resource_o7pr5"]
+script = ExtResource("6_txyw0")
+besedilo = "Kako se imenuje plod hrasta?"
+odgovori = Array[ExtResource("7_vc5cj")]([SubResource("Resource_la3dr"), SubResource("Resource_hcsi8"), SubResource("Resource_wi1le")])
+metadata/_custom_type_script = "uid://dqtr78135l4ej"
+
+[sub_resource type="Resource" id="Resource_hyj2l"]
+script = ExtResource("7_vc5cj")
+pravilno = true
+besedilo = "V Evropi in zahodni Aziji."
+metadata/_custom_type_script = "uid://cwti87s0mkmid"
+
+[sub_resource type="Resource" id="Resource_vuqay"]
+script = ExtResource("7_vc5cj")
+besedilo = "Po vsem svetu."
+metadata/_custom_type_script = "uid://cwti87s0mkmid"
+
+[sub_resource type="Resource" id="Resource_wfmv0"]
+script = ExtResource("7_vc5cj")
+besedilo = "V Evropi in Ameriki"
+metadata/_custom_type_script = "uid://cwti87s0mkmid"
+
+[sub_resource type="Resource" id="Resource_wxrqn"]
+script = ExtResource("6_txyw0")
+besedilo = "Kje raste?"
+odgovori = Array[ExtResource("7_vc5cj")]([SubResource("Resource_hyj2l"), SubResource("Resource_vuqay"), SubResource("Resource_wfmv0")])
+metadata/_custom_type_script = "uid://dqtr78135l4ej"
 
 [sub_resource type="ArrayMesh" id="ArrayMesh_jscy8"]
 
 [sub_resource type="SphereShape3D" id="SphereShape3D_pm3ni"]
 
+[sub_resource type="Resource" id="Resource_n756u"]
+script = ExtResource("7_vc5cj")
+besedilo = "V gorah, na skalnatem terenu."
+metadata/_custom_type_script = "uid://cwti87s0mkmid"
+
+[sub_resource type="Resource" id="Resource_k33j2"]
+script = ExtResource("7_vc5cj")
+pravilno = true
+besedilo = "V gozdovih, na vlažnih tleh."
+metadata/_custom_type_script = "uid://cwti87s0mkmid"
+
+[sub_resource type="Resource" id="Resource_2cjf7"]
+script = ExtResource("7_vc5cj")
+besedilo = "Na suhih, sončnih travnikih in peščenih tleh."
+metadata/_custom_type_script = "uid://cwti87s0mkmid"
+
+[sub_resource type="Resource" id="Resource_4e8e3"]
+script = ExtResource("6_txyw0")
+besedilo = "V kakšnem okolju raste čemaž?"
+odgovori = Array[ExtResource("7_vc5cj")]([SubResource("Resource_n756u"), SubResource("Resource_k33j2"), SubResource("Resource_2cjf7")])
+metadata/_custom_type_script = "uid://dqtr78135l4ej"
+
+[sub_resource type="Resource" id="Resource_5gihh"]
+script = ExtResource("7_vc5cj")
+pravilno = true
+besedilo = "Šmarnici in podlesku. "
+metadata/_custom_type_script = "uid://cwti87s0mkmid"
+
+[sub_resource type="Resource" id="Resource_407df"]
+script = ExtResource("7_vc5cj")
+besedilo = "Regratu in podlesku."
+metadata/_custom_type_script = "uid://cwti87s0mkmid"
+
+[sub_resource type="Resource" id="Resource_4sqen"]
+script = ExtResource("7_vc5cj")
+besedilo = "Koprivi in šmarnici."
+metadata/_custom_type_script = "uid://cwti87s0mkmid"
+
+[sub_resource type="Resource" id="Resource_w6a6y"]
+script = ExtResource("6_txyw0")
+besedilo = "Katerima strupenima rastlinama je podoben?"
+odgovori = Array[ExtResource("7_vc5cj")]([SubResource("Resource_5gihh"), SubResource("Resource_407df"), SubResource("Resource_4sqen")])
+metadata/_custom_type_script = "uid://dqtr78135l4ej"
+
+[sub_resource type="Resource" id="Resource_knlx5"]
+script = ExtResource("7_vc5cj")
+besedilo = "Šmarnica in podlesek."
+metadata/_custom_type_script = "uid://cwti87s0mkmid"
+
+[sub_resource type="Resource" id="Resource_pes4l"]
+script = ExtResource("7_vc5cj")
+pravilno = true
+besedilo = "Česen in čebula."
+metadata/_custom_type_script = "uid://cwti87s0mkmid"
+
+[sub_resource type="Resource" id="Resource_s5e0g"]
+script = ExtResource("7_vc5cj")
+besedilo = "Regrat in kopriva."
+metadata/_custom_type_script = "uid://cwti87s0mkmid"
+
+[sub_resource type="Resource" id="Resource_uya8e"]
+script = ExtResource("6_txyw0")
+besedilo = "Je iz istega rodu kot sta:"
+odgovori = Array[ExtResource("7_vc5cj")]([SubResource("Resource_knlx5"), SubResource("Resource_pes4l"), SubResource("Resource_s5e0g")])
+metadata/_custom_type_script = "uid://dqtr78135l4ej"
+
 [sub_resource type="ArrayMesh" id="ArrayMesh_jkv2x"]
 
-[sub_resource type="SphereShape3D" id="SphereShape3D_c571f"]
-radius = 0.5056173
-
 [sub_resource type="GDScript" id="GDScript_ids8r"]
-script/source = "extends \"res://scripts/scripts_stvari/stvar.gd\"
+script/source = "extends \"res://scripts/scripts_rastline/rastlina.gd\"
+
+
+# Called every frame. 'delta' is the elapsed time since the previous frame.
+func _init() -> void:
+	video = preload(\"res://assets/rastline/cemaz/cemaz_animacija.ogv\")
 
 func _ready() -> void:
 	super._ready()
 	
 func vrniSliko():
-	pass
-	#var slika = preload(\"res://assets/rastline/cemaz/cemaz.jpg\")
-	#return slika
+	var slika = preload(\"res://assets/rastline/cemaz/cemaz.jpg\")
+	return slika
+
+func vrniOpis():
+	var opis = opisi[0]
+	return opis
 "
+
+[sub_resource type="Resource" id="Resource_ih3m7"]
+script = ExtResource("7_vc5cj")
+pravilno = true
+besedilo = "Korenika."
+metadata/_custom_type_script = "uid://cwti87s0mkmid"
+
+[sub_resource type="Resource" id="Resource_11yus"]
+script = ExtResource("7_vc5cj")
+besedilo = "Habat."
+metadata/_custom_type_script = "uid://cwti87s0mkmid"
+
+[sub_resource type="Resource" id="Resource_b6ruc"]
+script = ExtResource("7_vc5cj")
+besedilo = "Podlesek."
+metadata/_custom_type_script = "uid://cwti87s0mkmid"
+
+[sub_resource type="Resource" id="Resource_155or"]
+script = ExtResource("6_txyw0")
+besedilo = "Kako se imenuje podzemeljsko steblo?"
+odgovori = Array[ExtResource("7_vc5cj")]([SubResource("Resource_ih3m7"), SubResource("Resource_11yus"), SubResource("Resource_b6ruc")])
+metadata/_custom_type_script = "uid://dqtr78135l4ej"
+
+[sub_resource type="Resource" id="Resource_vtx2l"]
+script = ExtResource("7_vc5cj")
+pravilno = true
+besedilo = "Vlažnih, z dušikom bogatih in ilovnatih."
+metadata/_custom_type_script = "uid://cwti87s0mkmid"
+
+[sub_resource type="Resource" id="Resource_63lxy"]
+script = ExtResource("7_vc5cj")
+besedilo = "Vlažnih in opečnih"
+metadata/_custom_type_script = "uid://cwti87s0mkmid"
+
+[sub_resource type="Resource" id="Resource_fjhjs"]
+script = ExtResource("7_vc5cj")
+besedilo = "Suhih in ilovnatih"
+metadata/_custom_type_script = "uid://cwti87s0mkmid"
+
+[sub_resource type="Resource" id="Resource_bfu41"]
+script = ExtResource("6_txyw0")
+besedilo = "Na kakšnih tleh uspeva?"
+odgovori = Array[ExtResource("7_vc5cj")]([SubResource("Resource_vtx2l"), SubResource("Resource_63lxy"), SubResource("Resource_fjhjs")])
+metadata/_custom_type_script = "uid://dqtr78135l4ej"
+
+[sub_resource type="Resource" id="Resource_r4ag1"]
+script = ExtResource("7_vc5cj")
+pravilno = true
+besedilo = "Kot diuretik in za odganjanje škodljivcev."
+metadata/_custom_type_script = "uid://cwti87s0mkmid"
+
+[sub_resource type="Resource" id="Resource_v0wtd"]
+script = ExtResource("7_vc5cj")
+besedilo = "Kot psihadelik in za odganjanje glodalcev."
+metadata/_custom_type_script = "uid://cwti87s0mkmid"
+
+[sub_resource type="Resource" id="Resource_sgvw8"]
+script = ExtResource("7_vc5cj")
+besedilo = "Kot zdravilo proti alergijam in odvajalo."
+metadata/_custom_type_script = "uid://cwti87s0mkmid"
+
+[sub_resource type="Resource" id="Resource_6nfnn"]
+script = ExtResource("6_txyw0")
+besedilo = "Kako so ga uporabljali včasih?"
+odgovori = Array[ExtResource("7_vc5cj")]([SubResource("Resource_r4ag1"), SubResource("Resource_v0wtd"), SubResource("Resource_sgvw8")])
+metadata/_custom_type_script = "uid://dqtr78135l4ej"
 
 [sub_resource type="ArrayMesh" id="ArrayMesh_0loja"]
 
+[sub_resource type="Resource" id="Resource_4ue30"]
+script = ExtResource("7_vc5cj")
+besedilo = "Čemaža"
+metadata/_custom_type_script = "uid://cwti87s0mkmid"
+
+[sub_resource type="Resource" id="Resource_k42av"]
+script = ExtResource("7_vc5cj")
+besedilo = "Bezga"
+metadata/_custom_type_script = "uid://cwti87s0mkmid"
+
+[sub_resource type="Resource" id="Resource_gr8w0"]
+script = ExtResource("7_vc5cj")
+pravilno = true
+besedilo = "Žafrana"
+metadata/_custom_type_script = "uid://cwti87s0mkmid"
+
+[sub_resource type="Resource" id="Resource_673bd"]
+script = ExtResource("6_txyw0")
+besedilo = "Cvetovi so podobni cvetovom…"
+odgovori = Array[ExtResource("7_vc5cj")]([SubResource("Resource_4ue30"), SubResource("Resource_k42av"), SubResource("Resource_gr8w0")])
+metadata/_custom_type_script = "uid://dqtr78135l4ej"
+
+[sub_resource type="Resource" id="Resource_akjxb"]
+script = ExtResource("7_vc5cj")
+pravilno = true
+besedilo = "Na vlažnih travnikih in ob gozdovih."
+metadata/_custom_type_script = "uid://cwti87s0mkmid"
+
+[sub_resource type="Resource" id="Resource_vrx01"]
+script = ExtResource("7_vc5cj")
+besedilo = "Na peščenih tleh in ob gozdovih."
+metadata/_custom_type_script = "uid://cwti87s0mkmid"
+
+[sub_resource type="Resource" id="Resource_1uevf"]
+script = ExtResource("7_vc5cj")
+besedilo = "Na skalnatih območjih"
+metadata/_custom_type_script = "uid://cwti87s0mkmid"
+
+[sub_resource type="Resource" id="Resource_tc087"]
+script = ExtResource("6_txyw0")
+besedilo = "Kje raste?"
+odgovori = Array[ExtResource("7_vc5cj")]([SubResource("Resource_akjxb"), SubResource("Resource_vrx01"), SubResource("Resource_1uevf")])
+metadata/_custom_type_script = "uid://dqtr78135l4ej"
+
+[sub_resource type="Resource" id="Resource_73205"]
+script = ExtResource("7_vc5cj")
+pravilno = true
+besedilo = "Kolhicina"
+metadata/_custom_type_script = "uid://cwti87s0mkmid"
+
+[sub_resource type="Resource" id="Resource_0tljd"]
+script = ExtResource("7_vc5cj")
+besedilo = "Kalija"
+metadata/_custom_type_script = "uid://cwti87s0mkmid"
+
+[sub_resource type="Resource" id="Resource_mgpkq"]
+script = ExtResource("7_vc5cj")
+besedilo = "Atropina"
+metadata/_custom_type_script = "uid://cwti87s0mkmid"
+
+[sub_resource type="Resource" id="Resource_xmrkg"]
+script = ExtResource("6_txyw0")
+besedilo = "Zaradi katere snovi je strupen?"
+odgovori = Array[ExtResource("7_vc5cj")]([SubResource("Resource_73205"), SubResource("Resource_0tljd"), SubResource("Resource_mgpkq")])
+metadata/_custom_type_script = "uid://dqtr78135l4ej"
+
 [sub_resource type="ArrayMesh" id="ArrayMesh_e755i"]
+
+[sub_resource type="Resource" id="Resource_eh25q"]
+script = ExtResource("7_vc5cj")
+besedilo = "Na soncu"
+metadata/_custom_type_script = "uid://cwti87s0mkmid"
+
+[sub_resource type="Resource" id="Resource_joh2r"]
+script = ExtResource("7_vc5cj")
+pravilno = true
+besedilo = "V senci"
+metadata/_custom_type_script = "uid://cwti87s0mkmid"
+
+[sub_resource type="Resource" id="Resource_yton5"]
+script = ExtResource("7_vc5cj")
+besedilo = "Na suhih tleh"
+metadata/_custom_type_script = "uid://cwti87s0mkmid"
+
+[sub_resource type="Resource" id="Resource_4ahvx"]
+script = ExtResource("6_txyw0")
+besedilo = "Gaber uspeva…"
+odgovori = Array[ExtResource("7_vc5cj")]([SubResource("Resource_eh25q"), SubResource("Resource_joh2r"), SubResource("Resource_yton5")])
+metadata/_custom_type_script = "uid://dqtr78135l4ej"
+
+[sub_resource type="Resource" id="Resource_2cr71"]
+script = ExtResource("7_vc5cj")
+pravilno = true
+besedilo = "Mačice"
+metadata/_custom_type_script = "uid://cwti87s0mkmid"
+
+[sub_resource type="Resource" id="Resource_1hbcg"]
+script = ExtResource("7_vc5cj")
+besedilo = "“Helikopterčki”"
+metadata/_custom_type_script = "uid://cwti87s0mkmid"
+
+[sub_resource type="Resource" id="Resource_m4o51"]
+script = ExtResource("7_vc5cj")
+besedilo = "Storžki"
+metadata/_custom_type_script = "uid://cwti87s0mkmid"
+
+[sub_resource type="Resource" id="Resource_jp61a"]
+script = ExtResource("6_txyw0")
+besedilo = "Kako se reče obliki gabrovih cvetov?"
+odgovori = Array[ExtResource("7_vc5cj")]([SubResource("Resource_2cr71"), SubResource("Resource_1hbcg"), SubResource("Resource_m4o51")])
+metadata/_custom_type_script = "uid://dqtr78135l4ej"
+
+[sub_resource type="Resource" id="Resource_esrwe"]
+script = ExtResource("7_vc5cj")
+pravilno = true
+besedilo = "Za kurjavo"
+metadata/_custom_type_script = "uid://cwti87s0mkmid"
+
+[sub_resource type="Resource" id="Resource_4b36k"]
+script = ExtResource("7_vc5cj")
+besedilo = "Za izdelavo papirja"
+metadata/_custom_type_script = "uid://cwti87s0mkmid"
+
+[sub_resource type="Resource" id="Resource_683hg"]
+script = ExtResource("7_vc5cj")
+besedilo = "Ni primeren za uporabo."
+metadata/_custom_type_script = "uid://cwti87s0mkmid"
+
+[sub_resource type="Resource" id="Resource_1v8b0"]
+script = ExtResource("6_txyw0")
+besedilo = "Za kaj se uporablja gabrov les?"
+odgovori = Array[ExtResource("7_vc5cj")]([SubResource("Resource_esrwe"), SubResource("Resource_4b36k"), SubResource("Resource_683hg")])
+metadata/_custom_type_script = "uid://dqtr78135l4ej"
 
 [sub_resource type="ArrayMesh" id="ArrayMesh_vchkt"]
 
 [sub_resource type="SphereShape3D" id="SphereShape3D_xljpf"]
+
+[sub_resource type="Resource" id="Resource_wvlrk"]
+script = ExtResource("7_vc5cj")
+pravilno = true
+besedilo = "Solzica"
+metadata/_custom_type_script = "uid://cwti87s0mkmid"
+
+[sub_resource type="Resource" id="Resource_engxj"]
+script = ExtResource("7_vc5cj")
+besedilo = "Marija"
+metadata/_custom_type_script = "uid://cwti87s0mkmid"
+
+[sub_resource type="Resource" id="Resource_raiwf"]
+script = ExtResource("7_vc5cj")
+besedilo = "Zvonček"
+metadata/_custom_type_script = "uid://cwti87s0mkmid"
+
+[sub_resource type="Resource" id="Resource_roort"]
+script = ExtResource("6_txyw0")
+besedilo = "Katero je drugo ime za šmarnico?"
+odgovori = Array[ExtResource("7_vc5cj")]([SubResource("Resource_wvlrk"), SubResource("Resource_engxj"), SubResource("Resource_raiwf")])
+metadata/_custom_type_script = "uid://dqtr78135l4ej"
+
+[sub_resource type="Resource" id="Resource_gm02q"]
+script = ExtResource("7_vc5cj")
+besedilo = "Avtohtona"
+metadata/_custom_type_script = "uid://cwti87s0mkmid"
+
+[sub_resource type="Resource" id="Resource_07pt3"]
+script = ExtResource("7_vc5cj")
+pravilno = true
+besedilo = "Invazivna vrsta"
+metadata/_custom_type_script = "uid://cwti87s0mkmid"
+
+[sub_resource type="Resource" id="Resource_37xlc"]
+script = ExtResource("7_vc5cj")
+besedilo = "Naturalizirana vrsta"
+metadata/_custom_type_script = "uid://cwti87s0mkmid"
+
+[sub_resource type="Resource" id="Resource_83607"]
+script = ExtResource("6_txyw0")
+besedilo = "Za Severno Ameriko je šmarnica…"
+odgovori = Array[ExtResource("7_vc5cj")]([SubResource("Resource_gm02q"), SubResource("Resource_07pt3"), SubResource("Resource_37xlc")])
+metadata/_custom_type_script = "uid://dqtr78135l4ej"
+
+[sub_resource type="Resource" id="Resource_vny5k"]
+script = ExtResource("7_vc5cj")
+besedilo = "da so zelo krhke"
+metadata/_custom_type_script = "uid://cwti87s0mkmid"
+
+[sub_resource type="Resource" id="Resource_8lcmr"]
+script = ExtResource("7_vc5cj")
+pravilno = true
+besedilo = "da so robustne"
+metadata/_custom_type_script = "uid://cwti87s0mkmid"
+
+[sub_resource type="Resource" id="Resource_ga3rw"]
+script = ExtResource("7_vc5cj")
+besedilo = "da so nadzemne"
+metadata/_custom_type_script = "uid://cwti87s0mkmid"
+
+[sub_resource type="Resource" id="Resource_f5chs"]
+script = ExtResource("6_txyw0")
+besedilo = "Za njene korenike velja,…"
+odgovori = Array[ExtResource("7_vc5cj")]([SubResource("Resource_vny5k"), SubResource("Resource_8lcmr"), SubResource("Resource_ga3rw")])
+metadata/_custom_type_script = "uid://dqtr78135l4ej"
 
 [sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_7iui7"]
 points = PackedVector3Array(-30, -0.5, -30, -30, 0.5, -30, 29.999996, -0.5, -30, -30, -0.5, 29.999996, -30, 0.5, 29.999996, 29.999996, 0.5, -30, 29.999996, -0.5, 29.999996, 29.999996, 0.5, 29.999996)
@@ -76,6 +601,9 @@ tonemap_mode = 2
 glow_enabled = true
 
 [sub_resource type="CameraAttributesPractical" id="CameraAttributesPractical_jkv2x"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_5poiv"]
+bg_color = Color(0, 0, 0, 0.7254902)
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_dp3eg"]
 shader = ExtResource("16_muem4")
@@ -111,6 +639,7 @@ shadow_size = 23
 [sub_resource type="Theme" id="Theme_0ld40"]
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_muem4"]
+texture = ExtResource("13_dp3eg")
 region_rect = Rect2(-0.27322388, 0.08685303, 740.192, 465.00394)
 
 [sub_resource type="Theme" id="Theme_jkv2x"]
@@ -143,26 +672,62 @@ func _process(delta: float) -> void:
 "
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_dp3eg"]
+texture = ExtResource("13_dp3eg")
 
 [node name="main" type="Node3D" unique_id=2027404022]
 
 [node name="CrniBezeg" parent="." unique_id=1397879530 instance=ExtResource("43_cjqg0")]
+script = ExtResource("2_od4ux")
+ime = "Črni bezeg"
+strupenost = 1
+video = ExtResource("3_xljpf")
+opisi = Array[String](["OPIS: Črni bezeg je grm s suličastimi listi zarezanih robov. Socvetje sestavlja veliko število cvetov in je ploščate oblike. Te so drobni, imajo pet listkov bele barve in pet izstopajočih rumenih prašnikov. Plod je jagoda črne ali temno modre barve.", "KJE RASTE: Črni bezeg je zelo razširjena vrsta, avtohtona v Evropi, nahaja pa se tudi v Aziji ter Severni Ameriki. Ustrezajo mu suha do vlažna tla bogata s humusom, ilovnata in apnenčasta tla.", "UPORABA: Surovi plodovi črnega bezga so rahlo strupeni, zato jih uživamo toplotno obdelane. Iz bezgovih plodov in cvetov pripravljamo različne napitke, čaje, sirupe, sokove in marmelade. V Sloveniji je priljubljena šabesa, osvežilna pijača iz bezgovih cvetov."])
+slike = Array[Texture2D]([ExtResource("16_dnhof"), ExtResource("4_og1vs"), ExtResource("5_2wyq8")])
+vpr_odg = Array[ExtResource("6_txyw0")]([SubResource("Resource_ygd8o"), SubResource("Resource_1m7le"), SubResource("Resource_hj4tt")])
 
-[node name="MeshInstance3D" parent="CrniBezeg" index="0" unique_id=1893549]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -33)
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="CrniBezeg" unique_id=1003330317]
+transform = Transform3D(0.5462032, 0, -0.9692753, 0, 1.1125791, 0, 0.9692753, 0, 0.5462032, 0, 0.5330081, 21.84195)
+skeleton = NodePath("")
 
-[node name="Area3D" parent="CrniBezeg" index="1" unique_id=150169033]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.43687993, -32)
+[node name="Area3D2" type="Area3D" parent="CrniBezeg" unique_id=1861390713]
+transform = Transform3D(1.7034266, 0, -3.022848, 0, 3.4697654, 0, 3.022848, 0, 1.7034266, -0.6005721, 0.04694462, 21.975416)
 
-[node name="kocka" parent="CrniBezeg" unique_id=1597631660 instance=ExtResource("9_j4bwh")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, -33)
+[node name="CollisionShape3D" type="CollisionShape3D" parent="CrniBezeg/Area3D2" unique_id=1031840315]
+transform = Transform3D(2.9371924, 0, 2.3841858e-07, 0, 2.9371922, 0, -2.3841858e-07, 0, 2.9371924, 0.36224842, 0, 0.2041328)
+shape = SubResource("SphereShape3D_c571f")
+
+[node name="bezeg_veja_png" parent="CrniBezeg" unique_id=184412887 instance=ExtResource("45_j4bwh")]
+transform = Transform3D(1.642882, 0, 0, 0, 1.6428819, 0, 0, 0, 1.642882, -0.52255654, -0.6267542, 24.362223)
+
+[node name="Area3D3" type="Area3D" parent="CrniBezeg" unique_id=79243526]
+transform = Transform3D(1.7034266, 0, -3.022848, 0, 3.4697654, 0, 3.022848, 0, 1.7034266, -0.6005721, 0.04694462, -34.568436)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="CrniBezeg/Area3D3" unique_id=1582141524]
+transform = Transform3D(2.9371924, 0, 2.3841858e-07, 0, 2.9371922, 0, -2.3841858e-07, 0, 2.9371924, 0.36224842, 0, 0.2041328)
+shape = SubResource("SphereShape3D_c571f")
+
+[node name="bezeg_veja_png2" parent="CrniBezeg" unique_id=1539108868 instance=ExtResource("45_j4bwh")]
+transform = Transform3D(0.9745026, 0, -1.7293222, 0.17079476, 1.9752914, 0.09624577, 1.7208673, -0.19604614, 0.9697381, -1.2129555, -0.28487563, -32.40748)
 
 [node name="Dob" parent="." unique_id=1287512197 instance=ExtResource("43_cjqg0")]
+script = ExtResource("3_jscy8")
+ime = "Dob"
+video = ExtResource("2_kjtvk")
+opisi = Array[String](["OPIS: Dob je pri nas najpogostejši hrast. Zraste tudi preko 50 metrov v višino in ima močno deblo ter krošnjo nepravilne oblike. Lubje je sivo rjave barve z izrazitimi vertikalnimi režami. Ima značilne liste, ki so nepravilnih, zaobljenih oblik. Iz oplojenih cvetov se razvije želod, ki je sestavljen iz dveh delov: skledice ter oreška jajčaste oblike. Običajno živi do 600 let. ", "KJE RASTE: Dob je razširjen po celi Evropi in zahodni Aziji. Uspeva na vlažnih tleh, v nižinskih gozdovih.", "UPORABA: Dobov les je izjemno trd in odporen. Sodi med gospodarsko najpomembnejša drevesa, njegov les pa se uporablja za gradnjo plovil, sodov, stavbnega pohištva, pohištva, v gradbeništvu in za talne obloge. Želod se uporablja za krmo živali. "])
+slike = Array[Texture2D]([ExtResource("6_fv21b"), ExtResource("5_yq6so"), ExtResource("14_a82wo")])
+vpr_odg = Array[ExtResource("6_txyw0")]([SubResource("Resource_ruytr"), SubResource("Resource_o7pr5"), SubResource("Resource_wxrqn")])
 
 [node name="MeshInstance3D_dob" type="MeshInstance3D" parent="Dob" unique_id=1185020923]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -41.28421, 0, -36)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.71579, 0, 0)
 mesh = SubResource("ArrayMesh_jscy8")
 skeleton = NodePath("")
+
+[node name="Area3D2" type="Area3D" parent="Dob" unique_id=1393059179]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.71579, 0, 0)
+
+[node name="CollisionShape3D_dob" type="CollisionShape3D" parent="Dob/Area3D2" unique_id=201086816]
+transform = Transform3D(11.895375, 0, 0, 0, 11.895375, 0, 0, 0, 11.895375, 0, 0, 0)
+shape = SubResource("SphereShape3D_pm3ni")
 
 [node name="Area3D3" type="Area3D" parent="Dob" unique_id=1839914357]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -39.39221, 0, -37.31682)
@@ -171,13 +736,19 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -39.39221, 0, -37.31682)
 transform = Transform3D(11.895375, 0, 0, 0, 11.895375, 0, 0, 0, 11.895375, 0, 0, 0)
 shape = SubResource("SphereShape3D_pm3ni")
 
-[node name="kocka" parent="Dob" unique_id=546548635 instance=ExtResource("9_j4bwh")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -39, 1, -37)
+[node name="dob_koncni" parent="Dob" unique_id=2080820489 instance=ExtResource("77_ksmap")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -40.270355, -0.1228202, -36.81941)
+
+[node name="dob_koncni2" parent="Dob" unique_id=1688193873 instance=ExtResource("77_ksmap")]
+transform = Transform3D(0.53609204, 0, 0.8441596, 0, 1, 0, -0.8441596, 0, 0.53609204, 9.091446, -0.1228202, -0.08890071)
 
 [node name="Cemaz" parent="." unique_id=143892718 instance=ExtResource("43_cjqg0")]
-
-[node name="Area3D" parent="Cemaz" index="1" unique_id=150169033]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -17, -0.43687993, -5)
+script = ExtResource("5_pm3ni")
+ime = "Čemaž"
+video = ExtResource("17_ygd8o")
+opisi = Array[String](["OPIS: Čemaž je lukovka, ki raste od marca do junija. Zraste do največ 30 cm, cveti pa od aprila do maja. Socvetje vsebuje od šest do dvajset cvetov. Bele cvetove sestavlja šest listov in spominja na zvezdo. Njegovi listi so podolgovati in suličasti ter dišijo po česnu.", "Nabira se marca in aprila, preden zacveti. Nanj spominjata šmarnica in jesenski podlesek, ki sta smrtno nevarna. Čemaževi listi imajo dobro vidne peclje, ki posamično rastejo neposredno iz tal. Listna peclja šmarnice rastejo iz skupnega listnega tulca, listi jesenskega podleska pa rastejo posamično in  neposredno iz tal, vendar nimajo nadzemnega peclja", "KJE RASTE: Različne vrste čemaža so avtohtone Evropi in Aziji. Najdemo jih v vlažnejših gozdovih, v senčnih predelih.", "UPORABA: Čemaž je začimba blažjega okusa, ki spominja na sorodnika česen in čebula. Uporablja se v ljudski medicini, ker naj bi imel protivnetne in antibakterijske lastnosti. "])
+slike = Array[Texture2D]([ExtResource("7_2wyq8"), ExtResource("9_vxglm"), ExtResource("12_xrs0c"), ExtResource("21_j4bwh")])
+vpr_odg = Array[ExtResource("6_txyw0")]([SubResource("Resource_4e8e3"), SubResource("Resource_w6a6y"), SubResource("Resource_uya8e")])
 
 [node name="MeshInstance3D_cemaz" type="MeshInstance3D" parent="Cemaz" unique_id=298896123]
 transform = Transform3D(0.5, 0, 0, 0, 0.5, 0, 0, 0, 0.5, -15.487415, 0.54433095, -7.058029)
@@ -193,12 +764,28 @@ transform = Transform3D(0.458182, 0, 0, 0, 0.458182, 0, 0, 0, 0.458182, -14.7360
 transform = Transform3D(9.953164, 0, 0, 0, 9.953164, 0, 0, 0, 9.953164, -0.2996292, 1.1245732, 0.06418854)
 shape = SubResource("SphereShape3D_c571f")
 
-[node name="kocka" parent="Cemaz" unique_id=1170011539 instance=ExtResource("9_j4bwh")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15, 2, -7)
+[node name="cemaz_trop" parent="Cemaz" unique_id=1655361740 instance=ExtResource("46_vc5cj")]
+transform = Transform3D(0.99915683, 0.041008018, -0.0019855392, -0.041056056, 0.9979878, -0.04832089, 0, 0.048361667, 0.99882996, -14.657136, 0.6756458, -7.261366)
+
+[node name="Area3D2" type="Area3D" parent="Cemaz" unique_id=1953131819]
+transform = Transform3D(0.458182, 0, 0, 0, 0.458182, 0, 0, 0, 0.458182, -14.736067, 0.54433095, 2.455112)
+
+[node name="CollisionShape3D_cemaz" type="CollisionShape3D" parent="Cemaz/Area3D2" unique_id=1077518243]
+transform = Transform3D(9.953165, 0, 0, 0, 9.953165, 0, 0, 0, 9.953165, 109.23589, -1.0579659, 61.9718)
+shape = SubResource("SphereShape3D_c571f")
+
+[node name="cemaz_trop2" parent="Cemaz" unique_id=199419049 instance=ExtResource("46_vc5cj")]
+transform = Transform3D(0.99915683, 0.041008018, -0.0019855392, -0.041056056, 0.9979878, -0.04832089, 0, 0.048361667, 0.99882996, 35.093983, -0.4763478, 31.052156)
 
 [node name="SmrdljiviBezeg" parent="." unique_id=909103577 instance=ExtResource("43_cjqg0")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.106556, 0, 33.72248)
 script = SubResource("GDScript_ids8r")
+ime = "Smrdljivi bezeg"
+strupenost = 1
+video = ExtResource("23_ygd8o")
+opisi = Array[String](["OPIS: Smrdljivi bezeg ali habat je zelnata trajnica, ki raste od 1 do 2 metra visoko. Njegova stebla so pokončna in rastejo v gostih skupinah iz podzemeljskega stebla (korenike). Listi oddajajo smrdljiv vonj, od tod tudi ime. Socvetje je ploščato, cvetovi pa so drobni, beli in včasih rožnati. Plodovi so majhne črne jagode.", "KJE RASTE: Avtohton je v južni in srednji Evropi, zahodni Aziji in severni Afriki. Raste na sončnih in polsenčnih mestih, na vlažnih in z dušikom bogatih, pogosto ilovnatih tleh.", "UPORABA:Celotna rastlina je strupena in lahko povzroči bruhanje, drisko ter bolečine v trebuhu. Včasih so posušeno koreniko, liste in plodove uporabljali kot odvajalo, v vodi namočene cvetove pa za odganjanje glodalcev, ščurkov in stenic."])
+slike = Array[Texture2D]([ExtResource("21_augu2"), ExtResource("22_tm6hj"), ExtResource("23_kf5aa")])
+vpr_odg = Array[ExtResource("6_txyw0")]([SubResource("Resource_155or"), SubResource("Resource_bfu41"), SubResource("Resource_6nfnn")])
 
 [node name="MeshInstance3D" parent="SmrdljiviBezeg" index="0" unique_id=1893549]
 mesh = SubResource("ArrayMesh_0loja")
@@ -206,10 +793,18 @@ mesh = SubResource("ArrayMesh_0loja")
 [node name="Area3D" parent="SmrdljiviBezeg" index="1" unique_id=150169033]
 transform = Transform3D(6.839145, 0, 0, 0, 6.839145, 0, 0, 0, 6.839145, 0, -0.43687993, 0)
 
-[node name="kocka" parent="SmrdljiviBezeg" unique_id=448988210 instance=ExtResource("9_j4bwh")]
+[node name="smrdljivibezeg_trop2" parent="SmrdljiviBezeg" unique_id=788914849 instance=ExtResource("46_txyw0")]
+transform = Transform3D(0.5970874, 0, 0, 0, 0.5970874, 0, 0, 0, 0.5970874, -0.085596085, -0.21622223, 0.40065026)
 
 [node name="JesenskiPodlesek" parent="." unique_id=509629009 instance=ExtResource("43_cjqg0")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -11.483398)
+script = ExtResource("25_e755i")
+ime = "Jesenski podlesek"
+strupenost = 1
+video = ExtResource("28_j4bwh")
+opisi = Array[String](["OPIS: Jesenski podlesek je gomoljasta trajnica. Čebulica se nahaja do 20 cm globoko pod zemljo in jeseni požene vijolične cvetove. Listi se razvijejo šele naslednjo pomlad. Mladi listi so gladki in mesnati, na čemaž najbolj spominja konec marca in začetek aprila. Med listi se razvijejo mnogosemenske glavice (plodovi). V drugi polovici maja so listi tanki in porumeneli. ", "KJE RASTE: Razširjen je po vsej Sloveniji in večjem delu Evrope. Raste na vlažnih travnikih, ob gozdovih in na pašnikih.", "UPRABA: Jesenski podlesek je zelo strupen zaradi visokih koncentracij kolhicina. Že 5 gramov semen ali listov je lahko smrtno nevarnih. Zasebna uporaba je strogo prepovedana, čeprav se kolhicin v majhnih odmerkih sodobni medicini uporablja v zdravilih na recept predvsem pri akutnih napadih putike (protina) in nekaterih vnetnih boleznih."])
+slike = Array[Texture2D]([ExtResource("26_ro3en"), ExtResource("28_xhfw6"), ExtResource("28_e755i")])
+vpr_odg = Array[ExtResource("6_txyw0")]([SubResource("Resource_673bd"), SubResource("Resource_tc087"), SubResource("Resource_xmrkg")])
 
 [node name="MeshInstance3D" parent="JesenskiPodlesek" index="0" unique_id=1893549]
 mesh = SubResource("ArrayMesh_e755i")
@@ -217,16 +812,26 @@ mesh = SubResource("ArrayMesh_e755i")
 [node name="Area3D" parent="JesenskiPodlesek" index="1" unique_id=150169033]
 transform = Transform3D(5.8795094, 0, 0, 0, 5.8795094, 0, 0, 0, 5.8795094, 1.067688, -0.43687993, 0.5146656)
 
-[node name="kocka" parent="JesenskiPodlesek" unique_id=253507595 instance=ExtResource("9_j4bwh")]
+[node name="jesenskipodlesek_star_trop" parent="JesenskiPodlesek" unique_id=1674718845 instance=ExtResource("48_nvyfr")]
+transform = Transform3D(0.41283315, 0, 0, 0, 0.41185793, -0.028359316, 0, 0.028359316, 0.41185793, 0.67099, 0.059663594, 0.21442032)
 
 [node name="Gaber" parent="." unique_id=558343830 instance=ExtResource("43_cjqg0")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20.994843, 0, 23.284435)
+script = ExtResource("30_ro3en")
+ime = "Gaber"
+video = ExtResource("34_ksmap")
+opisi = Array[String](["OPIS: Gaber je listopadno drevo, ki zraste približno od 15 do 25 metrov visoko. Ima gladko, sivkasto deblo in jajčaste dvojno nazobčane liste. Cveti spomladi, njegovi cvetovi pa so združeni v mačice. Plodovi so majhni oreški, obdani z značilnimi listnatimi ovoji.", "KJE RASTE: Razširjen je po večjem delu Evrope. Pogosto raste v mešanih in listnatih gozdovih, na vlažnih travnikih in na pašnikih. Uspeva na vlažnih, tudi poplavnih tleh v senci.", "UPORABA: Gabrov les je izjemno trd. Uporablja se kot živa meja, za izdelavo orodij, glasbil, parketa in drv."])
+slike = Array[Texture2D]([ExtResource("31_1epgm"), ExtResource("32_152kg"), ExtResource("33_r4e17")])
+vpr_odg = Array[ExtResource("6_txyw0")]([SubResource("Resource_4ahvx"), SubResource("Resource_jp61a"), SubResource("Resource_1v8b0")])
 
 [node name="MeshInstance3D" parent="Gaber" index="0" unique_id=1893549]
 mesh = SubResource("ArrayMesh_vchkt")
 
 [node name="CollisionShape3D" parent="Gaber/Area3D" parent_id_path=PackedInt32Array(558343830, 150169033) index="0" unique_id=1509536775]
 transform = Transform3D(10.441632, 0, 0, 0, 10.441632, 0, 0, 0, 10.441632, 0, 0, 0)
+
+[node name="gaber_KONCNI" parent="Gaber" unique_id=2061313643 instance=ExtResource("37_j4bwh")]
+transform = Transform3D(0.9999981, 0.0010831112, -0.0016430272, -0.001087626, 0.9999956, -0.0027544468, 0.001640042, 0.0027562252, 0.9999949, 0.3970127, -0.2993219, -0.624609)
 
 [node name="Area3D2" type="Area3D" parent="Gaber" unique_id=994113367]
 transform = Transform3D(1.5724931, 0, 0, 0, 1.5724931, 0, 0, 0, 1.5724931, 48.419865, -0.43687993, -55.72001)
@@ -235,16 +840,23 @@ transform = Transform3D(1.5724931, 0, 0, 0, 1.5724931, 0, 0, 0, 1.5724931, 48.41
 transform = Transform3D(10.441632, 0, 0, 0, 10.441632, 0, 0, 0, 10.441632, 0, 0, 0)
 shape = SubResource("SphereShape3D_xljpf")
 
-[node name="kocka" parent="Gaber" unique_id=396369130 instance=ExtResource("9_j4bwh")]
+[node name="gaber_KONCNI2" parent="Gaber" unique_id=424053695 instance=ExtResource("37_j4bwh")]
+transform = Transform3D(0.29420644, 0.0029525263, 0.95573735, -0.001087626, 0.9999956, -0.0027544468, -0.9557413, -0.00022911764, 0.29420835, 49.120728, -0.2993219, -54.98998)
 
 [node name="Smarnica" parent="." unique_id=1372909337 instance=ExtResource("43_cjqg0")]
 transform = Transform3D(0.26108074, 0, 0, 0, 0.26108074, 0, 0, 0, 0.26108074, -39.1109, 0, 0)
+script = ExtResource("2_ro3en")
+ime = "Šmarnica"
+strupenost = 2
+video = ExtResource("38_xljpf")
+opisi = Array[String](["OPIS: Šmarnica ali solzica je zelnata trajnica z obsežnimi kolonijami, ki jih tvori preko korenik. Stebla zrastejo iz skupnega listnega tulca, do 30 cm visoko. Pozno pomladi cvetoča stebla imajo grozd s petimi do petnajstimi belimi cvetovi zvonaste oblike. Plodovi so majhne oranžno rdeče jagode.", "Avtohtona je v Evropi in Aziji, v Severni Ameriki pa velja za invazivno vrsto. Raste na vlažnih, s humusom bogatih tleh, v gozdovih, vrtovih in na jasah. Zaradi močnih korenik uspevajo tudi v skalnjakih.", "UPORABA: Šmarnica je zaradi koncentracije srčnih glikozidov smrtno nevarna. Včasih so zelo majhne količine šmarnice uporabljali kot odvajalo, danes pa se jo uporablja le kot okrasno rastlino. Sintetični približek njenemu vonju se uporablja za parfume."])
+slike = Array[Texture2D]([ExtResource("5_152kg"), ExtResource("6_r4e17"), ExtResource("4_1epgm")])
+vpr_odg = Array[ExtResource("6_txyw0")]([SubResource("Resource_roort"), SubResource("Resource_83607"), SubResource("Resource_f5chs")])
 
 [node name="Area3D" parent="Smarnica" index="1" unique_id=150169033]
 transform = Transform3D(35.354298, 0, 0, 0, 35.354298, 0, 0, 0, 35.354298, 0, -0.43687993, 0)
 
-[node name="kocka" parent="Smarnica" unique_id=644741052 instance=ExtResource("9_j4bwh")]
-transform = Transform3D(4.9, 0, 0, 0, 4.9, 0, 0, 0, 4.9, 0, 7.6604652, 0)
+[node name="smarnica_koncna" parent="Smarnica" unique_id=1842152308 instance=ExtResource("49_ty1g6")]
 
 [node name="ProtoController" parent="." unique_id=785542806 instance=ExtResource("8_85g3d")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.87365, -0.015081942, 0.44604683)
@@ -292,6 +904,289 @@ grow_vertical = 2
 mouse_filter = 1
 theme = ExtResource("20_j8jky")
 
+[node name="PanelPomoc" type="Panel" parent="ControlPanel" unique_id=767366150]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme = ExtResource("20_j8jky")
+theme_override_styles/panel = SubResource("StyleBoxFlat_5poiv")
+script = ExtResource("16_pm3ni")
+
+[node name="IconInv" type="TextureRect" parent="ControlPanel/PanelPomoc" unique_id=1840863157]
+layout_mode = 1
+offset_left = 102.0
+offset_top = 100.0
+offset_right = 161.0
+offset_bottom = 162.0
+texture = ExtResource("38_5he1u")
+expand_mode = 5
+stretch_mode = 4
+
+[node name="LabelInv" type="Label" parent="ControlPanel/PanelPomoc/IconInv" unique_id=174290281]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 64.0
+offset_top = -11.5
+offset_right = 159.0
+offset_bottom = 11.5
+grow_vertical = 2
+theme_override_font_sizes/font_size = 16
+text = "Inventorij"
+vertical_alignment = 1
+
+[node name="LabelI" type="Label" parent="ControlPanel/PanelPomoc/IconInv" unique_id=95586219]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -21.0
+offset_top = -18.0
+offset_right = 19.0
+offset_bottom = 12.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 16
+text = "I"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="IconOpis" type="TextureRect" parent="ControlPanel/PanelPomoc" unique_id=1358414868]
+layout_mode = 1
+offset_left = 101.0
+offset_top = 180.0
+offset_right = 160.0
+offset_bottom = 238.0
+theme = ExtResource("20_j8jky")
+texture = ExtResource("38_5he1u")
+expand_mode = 5
+stretch_mode = 4
+
+[node name="LabelOpis" type="Label" parent="ControlPanel/PanelPomoc/IconOpis" unique_id=302966142]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 61.0
+offset_top = -11.5
+offset_right = 206.0
+offset_bottom = 11.5
+grow_vertical = 2
+theme_override_font_sizes/font_size = 16
+text = "Opis rastline"
+vertical_alignment = 1
+
+[node name="LabelR" type="Label" parent="ControlPanel/PanelPomoc/IconOpis" unique_id=1523556368]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -15.0
+offset_right = 20.0
+offset_bottom = 15.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 16
+text = "O"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="IconPomoc" type="TextureRect" parent="ControlPanel/PanelPomoc" unique_id=1930015614]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -163.0
+offset_top = 99.0
+offset_right = -103.0
+offset_bottom = 159.0
+grow_horizontal = 0
+texture = ExtResource("38_5he1u")
+expand_mode = 5
+stretch_mode = 4
+
+[node name="LabelPomoc" type="Label" parent="ControlPanel/PanelPomoc/IconPomoc" unique_id=361295683]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = -178.0
+offset_top = -11.5
+offset_right = -4.0
+offset_bottom = 11.5
+grow_vertical = 2
+theme_override_font_sizes/font_size = 16
+text = "Pomoč"
+horizontal_alignment = 2
+vertical_alignment = 1
+
+[node name="LabelR" type="Label" parent="ControlPanel/PanelPomoc/IconPomoc" unique_id=2042624315]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -15.0
+offset_right = 20.0
+offset_bottom = 15.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 16
+text = "P"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="IconPremik" type="TextureRect" parent="ControlPanel/PanelPomoc" unique_id=113578586]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -172.18152
+offset_top = -141.00006
+offset_right = -5.1813965
+offset_bottom = -44.065186
+grow_horizontal = 0
+grow_vertical = 0
+texture = ExtResource("38_pibwh")
+expand_mode = 5
+stretch_mode = 4
+
+[node name="LabelPremik" type="Label" parent="ControlPanel/PanelPomoc/IconPremik" unique_id=1344936956]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -87.0
+offset_top = 1.019867
+offset_right = 87.0
+offset_bottom = 24.019867
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_font_sizes/font_size = 16
+text = "Premikanje"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="OpisZasuk" type="TextureRect" parent="ControlPanel/PanelPomoc" unique_id=1527331647]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -431.6311
+offset_top = -143.88031
+offset_right = -326.18176
+offset_bottom = -55.222168
+grow_horizontal = 0
+grow_vertical = 0
+rotation = 0.0041607865
+texture = ExtResource("24_c6pm6")
+expand_mode = 5
+stretch_mode = 4
+
+[node name="LabelZasuk" type="Label" parent="ControlPanel/PanelPomoc/OpisZasuk" unique_id=1901280108]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -75.95416
+offset_top = 12.024902
+offset_right = 98.04584
+offset_bottom = 35.024887
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_font_sizes/font_size = 16
+text = "Sukanje "
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="LabelNavodila" type="Label" parent="ControlPanel/PanelPomoc" unique_id=255803970]
+layout_mode = 1
+offset_left = 224.0
+offset_right = 614.0
+offset_bottom = 63.0
+theme = ExtResource("20_j8jky")
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+text = "Približaj se rastlini in ugotovi, če je prava."
+vertical_alignment = 1
+
+[node name="IconESC" type="TextureRect" parent="ControlPanel/PanelPomoc" unique_id=919666726]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -273.18152
+offset_top = -126.04889
+offset_right = -208.18152
+offset_bottom = -59.356567
+grow_horizontal = 0
+grow_vertical = 0
+texture = ExtResource("38_5he1u")
+expand_mode = 5
+stretch_mode = 4
+
+[node name="LabelIzpusti" type="Label" parent="ControlPanel/PanelPomoc/IconESC" unique_id=1245478972]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -42.0
+offset_top = 16.000015
+offset_right = 52.0
+offset_bottom = 39.000015
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_font_sizes/font_size = 16
+text = "Izpusti miško"
+vertical_alignment = 1
+
+[node name="LabelR" type="Label" parent="ControlPanel/PanelPomoc/IconESC" unique_id=2017668717]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -15.0
+offset_right = 20.0
+offset_bottom = 15.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 14
+text = "ESC"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Control" type="Control" parent="ControlPanel/PanelPomoc" unique_id=874579081]
+anchors_preset = 0
+offset_right = 1153.0
+offset_bottom = 650.0
+
 [node name="PanelKonec" type="Panel" parent="ControlPanel" unique_id=1366515194]
 process_mode = 3
 z_index = 1
@@ -308,6 +1203,7 @@ offset_bottom = 103.0
 grow_horizontal = 2
 grow_vertical = 2
 theme = ExtResource("29_qkpxi")
+script = ExtResource("20_2wyq8")
 
 [node name="PanelDeathText" type="Label" parent="ControlPanel/PanelKonec" unique_id=1357084913]
 layout_mode = 1
@@ -370,6 +1266,7 @@ offset_top = 226.0
 offset_right = 943.0
 offset_bottom = 461.0
 theme = ExtResource("29_qkpxi")
+script = ExtResource("14_jscy8")
 
 [node name="LabelIzberiDN" type="Label" parent="ControlPanel/PanelIzberiDN" unique_id=93856199]
 layout_mode = 1
@@ -496,6 +1393,7 @@ vertical_alignment = 1
 layout_mode = 1
 offset_right = 208.0
 offset_bottom = 80.0
+script = ExtResource("10_a8y0u")
 
 [node name="TextPoisciRastlino" type="Label" parent="ControlPanel/PanelPoisciRastlino" unique_id=865342677]
 layout_mode = 1
@@ -533,6 +1431,7 @@ theme_override_font_sizes/font_size = 20
 text = "Klikni na zaslon in premikaj miško!"
 horizontal_alignment = 1
 vertical_alignment = 1
+script = ExtResource("14_jkv2x")
 
 [node name="PanelTocke" type="Panel" parent="ControlPanel" unique_id=1797290855]
 layout_mode = 1
@@ -542,6 +1441,7 @@ anchor_right = 1.0
 offset_left = -205.0
 offset_bottom = 80.0
 grow_horizontal = 0
+script = ExtResource("11_yc10j")
 
 [node name="TextTocke" type="Label" parent="ControlPanel/PanelTocke" unique_id=926321000]
 layout_mode = 1
@@ -607,6 +1507,7 @@ grow_vertical = 2
 size_flags_horizontal = 4
 theme = SubResource("Theme_0ld40")
 theme_override_styles/panel = SubResource("StyleBoxTexture_muem4")
+script = ExtResource("17_y6deb")
 
 [node name="LabelOpisRastline" type="Label" parent="ControlPanel/PanelOpisRastline" unique_id=1242384129]
 custom_minimum_size = Vector2(257, 257)
@@ -731,6 +1632,7 @@ offset_bottom = 225.5
 grow_horizontal = 2
 grow_vertical = 2
 theme = ExtResource("29_qkpxi")
+script = ExtResource("2_fv21b")
 
 [node name="Control" type="Control" parent="ControlPanel/PanelInv" unique_id=475942625]
 layout_mode = 1
@@ -938,6 +1840,7 @@ offset_bottom = 221.0
 grow_horizontal = 2
 grow_vertical = 2
 theme = ExtResource("29_qkpxi")
+script = ExtResource("44_vc5cj")
 
 [node name="LabelVprasanje" type="Label" parent="ControlPanel/PanelKviz" unique_id=1145068336]
 layout_mode = 1
@@ -1192,20 +2095,20 @@ stream = ExtResource("72_kjtvk")
 [connection signal="pressed" from="ControlPanel/PanelKonec/ButtonDa" to="ControlPanel/PanelKonec" method="_on_button_pressed"]
 [connection signal="pressed" from="ControlPanel/PanelIzberiDN/ButtonDa" to="ControlPanel/PanelIzberiDN" method="_on_button_da_pressed"]
 [connection signal="pressed" from="ControlPanel/PanelIzberiDN/ButtonNe" to="ControlPanel/PanelIzberiDN" method="_on_button_ne_pressed"]
+[connection signal="pressed" from="ControlPanel/ButtonClosePomoc" to="ControlPanel/PanelPomoc" method="_on_button_close_pomoc_pressed"]
 [connection signal="pressed" from="ControlPanel/PanelOpisRastline/ButtonPuscicaLevo" to="ControlPanel/PanelOpisRastline" method="_on_button_puscica_levo_pressed"]
 [connection signal="pressed" from="ControlPanel/PanelOpisRastline/ButtonPuscicaDesno" to="ControlPanel/PanelOpisRastline" method="_on_button_puscica_desno_pressed"]
 [connection signal="pressed" from="ControlPanel/PanelOpisRastline/ButtonZapriOpis" to="ControlPanel/PanelOpisRastline" method="_on_button_zapri_opis_pressed"]
 [connection signal="pressed" from="ControlPanel/PanelInv/ButtonZapriInv" to="ControlPanel/PanelInv" method="_on_button_zapri_inv_pressed"]
 [connection signal="pressed" from="ControlPanel/PanelInv/ButtonInvLevo" to="ControlPanel/PanelInv" method="_on_button_inv_levo_pressed"]
 [connection signal="pressed" from="ControlPanel/PanelInv/ButtonInvDesno" to="ControlPanel/PanelInv" method="_on_button_inv_desno_pressed"]
+[connection signal="pressed" from="ControlPanel/ButtonPomoc" to="ControlPanel/PanelPomoc" method="_on_button_pomoc_pressed"]
 [connection signal="pressed" from="ControlPanel/ButtonOpis" to="ControlPanel/PanelOpisRastline" method="_on_button_opis_pressed"]
 [connection signal="pressed" from="ControlPanel/ButtonInv" to="ControlPanel/PanelInv" method="_on_button_inv_pressed"]
 [connection signal="pressed" from="ControlPanel/PanelKviz/Odgovori/Odg1/ButtonA" to="ControlPanel/PanelKviz" method="_on_button_a_pressed"]
 [connection signal="pressed" from="ControlPanel/PanelKviz/Odgovori/Odg2/ButtonB" to="ControlPanel/PanelKviz" method="_on_button_b_pressed"]
 [connection signal="pressed" from="ControlPanel/PanelKviz/Odgovori/Odg3/ButtonC" to="ControlPanel/PanelKviz" method="_on_button_c_pressed"]
 
-[editable path="CrniBezeg"]
-[editable path="Cemaz"]
 [editable path="SmrdljiviBezeg"]
 [editable path="JesenskiPodlesek"]
 [editable path="Gaber"]
