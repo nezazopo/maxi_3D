@@ -1,5 +1,4 @@
 extends Panel
-@onready var panel_opis_rastline: Panel = $"../PanelOpisRastline"
 @onready var label_pritisni: Label = $"../LabelPritisni"
 
 const GRID_CONTAINER_INV = preload("uid://d1rulweltkent")

@@ -19,7 +19,6 @@ extends CharacterBody3D
 
 @onready var panel_pomoc: Panel = $"../ControlPanel/PanelPomoc"
 @onready var panel_inv: Panel = $"../ControlPanel/PanelInv"
-@onready var panel_izberi_dn: Panel = $"../ControlPanel/PanelIzberiDN"
 @onready var stopinje: AudioStreamPlayer = $"../Avdio/Stopinje"
 @onready var texture_rect_esc: TextureRect = $"../ControlPanel/TextureRectESC"
 

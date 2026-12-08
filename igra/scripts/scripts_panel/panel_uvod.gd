@@ -1,7 +1,6 @@
 extends Panel
 @onready var label_pritisni: Label = $"../LabelPritisni"
 @onready var control_pomoc: Control = $"../ControlPomoc"
-@onready var panel_opis_rastline: Panel = $"../PanelOpisRastline"
 @onready var panel_inv: Panel = $"../PanelInv"
 @onready var button_close_pomoc: Button = $"../ButtonClosePomoc"
 
@@ -32,8 +31,6 @@ func toggle():
 	else:
 		if panel_inv.visible:
 			panel_inv.visible = false
-		if panel_opis_rastline:
-			panel_opis_rastline.visible = false
 		self.visible = true
 		button_close_pomoc.visible = true
 		control_pomoc.visible = false

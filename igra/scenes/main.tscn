@@ -5,14 +5,16 @@
 [ext_resource type="Script" uid="uid://dmnm30uihfj4r" path="res://scripts/game_manager.gd" id="5_tbgi4"]
 [ext_resource type="PackedScene" uid="uid://bs72ogkvdd7d6" path="res://addons/proto_controller/proto_controller.tscn" id="8_85g3d"]
 [ext_resource type="Script" uid="uid://bpai3xktmgbr7" path="res://scripts/scripts_panel/panel_poisci_rastlino.gd" id="10_a8y0u"]
-[ext_resource type="Texture2D" uid="uid://klu75cta44u2" path="res://assets/teksture/list.png" id="13_dp3eg"]
 [ext_resource type="Script" uid="uid://coc4kiauwdl4y" path="res://scripts/scripts_panel/label_pritisni.gd" id="14_jkv2x"]
 [ext_resource type="Script" uid="uid://f8uifoal7oko" path="res://scripts/scripts_panel/panel_uvod.gd" id="16_pm3ni"]
 [ext_resource type="Script" uid="uid://ddc87cpseu6vn" path="res://scripts/scripts_panel/panel_konec.gd" id="20_2wyq8"]
 [ext_resource type="Theme" uid="uid://tfhdn236x6mx" path="res://theme1.tres" id="20_j8jky"]
 [ext_resource type="Texture2D" uid="uid://c262xyil78jcr" path="res://assets/ikone/sukaj.png" id="24_c6pm6"]
+[ext_resource type="PackedScene" uid="uid://d3lki202433np" path="res://scenes/Lik.tscn" id="27_yq6so"]
+[ext_resource type="Script" uid="uid://c4v2noucowvnx" path="res://scripts/scripts_liki/lik.gd" id="28_fv21b"]
 [ext_resource type="Texture2D" uid="uid://ct62s3pnqy73u" path="res://assets/ikone/puscice_desno_white.png" id="29_j8jky"]
 [ext_resource type="Theme" uid="uid://bfwlny1oxbfb7" path="res://theme2.tres" id="29_qkpxi"]
+[ext_resource type="PackedScene" uid="uid://bv04s6ot8y1ks" path="res://assets/modeli/kocka.blend" id="29_tel4y"]
 [ext_resource type="Texture2D" uid="uid://bpfuspbc5kd6s" path="res://assets/ikone/backpack_white.png" id="34_j8jky"]
 [ext_resource type="Texture2D" uid="uid://blw2cp3yx8olm" path="res://assets/ikone/pomoc.png" id="36_fuf3a"]
 [ext_resource type="Texture2D" uid="uid://dpffi5gd1fuj7" path="res://assets/ikone/puscice_levo_white.png" id="38_0loja"]
@@ -82,9 +84,25 @@ shadow_color = Color(1, 1, 1, 0.08235294)
 shadow_size = 23
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_dp3eg"]
-texture = ExtResource("13_dp3eg")
 
 [node name="main" type="Node3D" unique_id=2027404022]
+
+[node name="Muca" parent="." unique_id=428187703 instance=ExtResource("27_yq6so")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5719147, -0.30009115, -2.5848074)
+script = ExtResource("28_fv21b")
+ime = "muca"
+"koImaš" = "prinesi mi krtačo grrrr\""
+"koNimaš" = "hwala uwu"
+
+[node name="kocka" parent="Muca" unique_id=558289782 instance=ExtResource("29_tel4y")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.1511871, 0)
+
+[node name="Krtača" parent="." unique_id=2019324976 instance=ExtResource("27_yq6so")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -55.909935, 0, 0)
+script = ExtResource("28_fv21b")
+ime = "Krtača"
+
+[node name="kocka" parent="Krtača" unique_id=15023919 instance=ExtResource("29_tel4y")]
 
 [node name="ProtoController" parent="." unique_id=785542806 instance=ExtResource("8_85g3d")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.87365, -0.015081942, 0.44604683)
@@ -771,4 +789,6 @@ stream = ExtResource("72_kjtvk")
 [connection signal="pressed" from="ControlPanel/ButtonPomoc" to="ControlPanel/PanelPomoc" method="_on_button_pomoc_pressed"]
 [connection signal="pressed" from="ControlPanel/ButtonInv" to="ControlPanel/PanelInv" method="_on_button_inv_pressed"]
 
+[editable path="Muca"]
+[editable path="Krtača"]
 [editable path="ProtoController"]

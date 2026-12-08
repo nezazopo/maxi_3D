@@ -1,7 +1,6 @@
 [gd_resource type="Theme" format=3 uid="uid://bfwlny1oxbfb7"]
 
 [ext_resource type="FontFile" uid="uid://bjpewfhdpoguk" path="res://assets/IM_Fell_English/IMFellEnglish-Regular.ttf" id="1_8v8pg"]
-[ext_resource type="Texture2D" uid="uid://klu75cta44u2" path="res://assets/teksture/list.png" id="1_hktir"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_hktir"]
 content_margin_left = 6.0
@@ -15,7 +14,6 @@ corner_radius_bottom_right = 10
 corner_radius_bottom_left = 10
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_8v8pg"]
-texture = ExtResource("1_hktir")
 
 [resource]
 default_font = ExtResource("1_8v8pg")
