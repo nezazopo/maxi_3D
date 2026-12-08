@@ -34,11 +34,6 @@ func _on_button_zapri_inv_pressed() -> void:
 		
 func toggle():
 	if self.visible == false:
-		panel_opis_rastline.visible = false
-		if label_pritisni.visible:
-			label_pritisni.visible = false
-		trenutnaStran = strani[0]
-		prikazi_stran()
 		self.visible = true
 	else:
 		self.visible = false

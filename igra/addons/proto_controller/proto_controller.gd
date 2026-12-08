@@ -18,7 +18,6 @@ extends CharacterBody3D
 @export var can_freefly : bool = false
 
 @onready var panel_pomoc: Panel = $"../ControlPanel/PanelPomoc"
-@onready var panel_opis_rastline: Panel = $"../ControlPanel/PanelOpisRastline"
 @onready var panel_inv: Panel = $"../ControlPanel/PanelInv"
 @onready var panel_izberi_dn: Panel = $"../ControlPanel/PanelIzberiDN"
 @onready var stopinje: AudioStreamPlayer = $"../Avdio/Stopinje"
@@ -193,11 +192,6 @@ func _process(delta: float):
 		label_pritisni.visible = true
 		texture_rect_esc.visible = false
 		can_move = true
-	if panel_pomoc.visible or panel_opis_rastline.visible or panel_inv.visible or panel_izberi_dn.visible:
-		release_mouse()
-		texture_rect_esc.visible = false
-		can_move = false
-		label_pritisni.visible = false
 	if mouse_captured:
 		label_pritisni.visible = false
 		texture_rect_esc.visible = true
