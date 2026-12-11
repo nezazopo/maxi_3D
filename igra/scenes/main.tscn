@@ -6,6 +6,7 @@
 [ext_resource type="PackedScene" uid="uid://bs72ogkvdd7d6" path="res://addons/proto_controller/proto_controller.tscn" id="8_85g3d"]
 [ext_resource type="Script" uid="uid://bpai3xktmgbr7" path="res://scripts/scripts_panel/panel_poisci_rastlino.gd" id="10_a8y0u"]
 [ext_resource type="Script" uid="uid://coc4kiauwdl4y" path="res://scripts/scripts_panel/label_pritisni.gd" id="14_jkv2x"]
+[ext_resource type="Texture2D" uid="uid://chjbprki6spk2" path="res://assets/teksture/list.png" id="16_fv21b"]
 [ext_resource type="Script" uid="uid://f8uifoal7oko" path="res://scripts/scripts_panel/panel_uvod.gd" id="16_pm3ni"]
 [ext_resource type="Script" uid="uid://ddc87cpseu6vn" path="res://scripts/scripts_panel/panel_konec.gd" id="20_2wyq8"]
 [ext_resource type="Theme" uid="uid://tfhdn236x6mx" path="res://theme1.tres" id="20_j8jky"]
@@ -83,6 +84,9 @@ corner_radius_bottom_left = 10
 shadow_color = Color(1, 1, 1, 0.08235294)
 shadow_size = 23
 
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_tel4y"]
+texture = ExtResource("16_fv21b")
+
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_dp3eg"]
 
 [node name="main" type="Node3D" unique_id=2027404022]
@@ -91,8 +95,7 @@ shadow_size = 23
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5719147, -0.30009115, -2.5848074)
 script = ExtResource("28_fv21b")
 ime = "muca"
-"koImaš" = "prinesi mi krtačo grrrr\""
-"koNimaš" = "hwala uwu"
+"koImaš" = "hvala uwu"
 
 [node name="kocka" parent="Muca" unique_id=558289782 instance=ExtResource("29_tel4y")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.1511871, 0)
@@ -541,6 +544,7 @@ offset_bottom = 225.5
 grow_horizontal = 2
 grow_vertical = 2
 theme = ExtResource("29_qkpxi")
+theme_override_styles/panel = SubResource("StyleBoxTexture_tel4y")
 script = ExtResource("2_fv21b")
 
 [node name="Control" type="Control" parent="ControlPanel/PanelInv" unique_id=475942625]

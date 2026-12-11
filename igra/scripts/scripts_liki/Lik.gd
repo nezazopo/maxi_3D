@@ -3,7 +3,8 @@ class_name Lik
 
 @export var ime: String
 @export var koImaš: String
-@export var koNimaš: String
+#katera vrsta spremenljivke je to?:
+#@export var koNimaš: ?
 
 var isPlayerInside = false
 
@@ -20,28 +21,26 @@ func _on_body_entered(body: Node3D):
 		game_manager.trenutniLik = self
 		isPlayerInside = true
 		
-		var indeks = game_manager.liki.find(self)
-		
-		# Varnostni check
-		if indeks == -1 or indeks >= game_manager.stvari.size():
-			print("Napaka: indeks ni veljaven! indeks =", indeks)
-			return
-		
-		# Posebej za Krtačo – takoj jo dobiš
 		if self.ime == "Krtača":
-			game_manager.stvari[indeks].prisotnost = true
+			for s in game_manager.stvari:
+				if s.ime == "Krtača":
+					# dopolni (ena vrstica)
+					print("dobil si krtačo")
 		
-		# Preveri, ali stvar imaš
-		if game_manager.stvari[indeks].prisotnost == true:
-			print(self.koImaš)
-		else:
-			print(self.koNimaš)
+		if self.ime == "muca":
+			for s in game_manager.stvari:
+				# kaj iščemo?:
+				#if s.ime == 
+					if s.prisotnost == true:
+						print(self.koImaš)
+						for s2 in game_manager.stvari:
+							if s2.ime == "Muha":
+								if s2.prisotnost == true:
+									print(self.koImaš)
+					else:
+						print(self.koNimaš)
 
 func _on_body_exited(body: Node3D):
 	if body is CharacterBody3D:
 		isPlayerInside = false
 		game_manager.trenutniLik = null
-
-func prikazi_govor():
-	if game_manager.trenutniLik:
-		print(game_manager.trenutniLik.ime)

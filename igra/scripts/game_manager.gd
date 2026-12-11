@@ -1,8 +1,9 @@
 extends Node
 
 var liki: Array[Lik] = []
-var trenutniLik = null
 var stvari: Array[Stvar] = []
+
+var trenutniLik = null
 var konec = false
 
 @onready var timer: Timer = $"../Timer"
